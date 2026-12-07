@@ -24797,3 +24797,74 @@
 - **pricing.output_price_per_1m** | openai/gpt-4o-2024-08-06 | `10.0` -> `15.0`
 - **pricing.input_price_per_1m** | openai/gpt-4o-mini-2024-07-18 | `0.15` -> `0.3`
 - **pricing.output_price_per_1m** | openai/gpt-4o-mini-2024-07-18 | `0.6` -> `1.2`
+
+## 2026-12-07 - collect
+
+- **pricing.*** | qwen/qwen4-35b-a3b:tee | `None` -> `new pricing`
+- **pricing.input_price_per_1m** | inclusionai/lingsante-3.1-air-vl | `0.06` -> `0.12`
+- **pricing.output_price_per_1m** | inclusionai/lingsante-3.1-air-vl | `0.18` -> `0.36`
+- **pricing.input_price_per_1m** | thinkingmachines/inkling-2-mini | `0.06` -> `0.02475`
+- **pricing.output_price_per_1m** | thinkingmachines/inkling-2-mini | `0.24` -> `0.099`
+- **pricing.*** | thinkingmachines/inkling-2-mini:tee | `None` -> `new pricing`
+- **pricing.input_price_per_1m** | minimax/minimax-m3.1-flash | `0.15` -> `0.075`
+- **pricing.output_price_per_1m** | minimax/minimax-m3.1-flash | `0.6` -> `0.3`
+- **pricing.input_price_per_1m** | ~deepseek/deepseek-pro-latest | `0.3` -> `0.1259`
+- **pricing.input_price_per_1m** | ~z-ai/glm-flash-latest | `0.0356` -> `0.0399`
+- **pricing.output_price_per_1m** | ~z-ai/glm-flash-latest | `0.08149999999999999` -> `0.0784`
+- **pricing.input_price_per_1m** | z-ai/glm-5.3-flash | `0.0356` -> `0.0399`
+- **pricing.output_price_per_1m** | z-ai/glm-5.3-flash | `0.08149999999999999` -> `0.0784`
+- **pricing.input_price_per_1m** | deepseek/deepseek-v4-pro-0813 | `0.3` -> `0.1259`
+- **pricing.input_price_per_1m** | tencent/hy3 | `0.13199999999999998` -> `0.0825`
+- **pricing.output_price_per_1m** | tencent/hy3 | `0.5279999999999999` -> `0.33`
+- **pricing.*** | z-ai/glm-5.2:tee | `None` -> `new pricing`
+- **pricing.input_price_per_1m** | nvidia/nemotron-3-ultra-550b-a55b | `0.5` -> `0.25`
+- **pricing.output_price_per_1m** | nvidia/nemotron-3-ultra-550b-a55b | `2.1500000000000004` -> `2.0`
+- **pricing.input_price_per_1m** | qwen/qwen3.6-35b-a3b | `0.12` -> `0.111`
+- **pricing.output_price_per_1m** | qwen/qwen3.6-35b-a3b | `0.8999999999999999` -> `0.8350000000000001`
+- **pricing.output_price_per_1m** | qwen/qwen3.6-27b | `2.0` -> `2.43`
+- **pricing.input_price_per_1m** | deepseek/deepseek-v4-pro | `0.8899999999999999` -> `0.65586`
+- **pricing.output_price_per_1m** | deepseek/deepseek-v4-pro | `1.5069` -> `1.5639`
+- **pricing.input_price_per_1m** | z-ai/glm-5.1 | `1.4` -> `0.8498`
+- **pricing.output_price_per_1m** | z-ai/glm-5.1 | `4.4` -> `2.6708`
+- **pricing.*** | z-ai/glm-5.1:tee | `None` -> `new pricing`
+- **pricing.input_price_per_1m** | google/gemma-4-26b-a4b-it | `0.09` -> `0.04455`
+- **pricing.output_price_per_1m** | google/gemma-4-26b-a4b-it | `0.3` -> `0.16335`
+- **pricing.*** | google/gemma-4-26b-a4b-it:tee | `None` -> `new pricing`
+- **pricing.input_price_per_1m** | openai/gpt-5.2 | `1.75` -> `3.5`
+- **pricing.output_price_per_1m** | openai/gpt-5.2 | `14.0` -> `28.0`
+- **pricing.input_price_per_1m** | openai/gpt-5.1 | `1.25` -> `2.5`
+- **pricing.output_price_per_1m** | openai/gpt-5.1 | `10.0` -> `20.0`
+- **pricing.input_price_per_1m** | openai/gpt-5 | `1.25` -> `2.5`
+- **pricing.output_price_per_1m** | openai/gpt-5 | `10.0` -> `20.0`
+- **pricing.input_price_per_1m** | openai/gpt-5-mini | `0.25` -> `0.45`
+- **pricing.output_price_per_1m** | openai/gpt-5-mini | `2.0` -> `3.6`
+- **pricing.input_price_per_1m** | openai/gpt-5-nano | `0.049999999999999996` -> `0.05`
+- **pricing.output_price_per_1m** | openai/gpt-5-nano | `0.39999999999999997` -> `0.4`
+- **pricing.input_price_per_1m** | openai/gpt-4.1 | `2.0` -> `3.5`
+- **pricing.output_price_per_1m** | openai/gpt-4.1 | `8.0` -> `14.0`
+- **pricing.input_price_per_1m** | openai/gpt-4.1-mini | `0.39999999999999997` -> `0.7`
+- **pricing.output_price_per_1m** | openai/gpt-4.1-mini | `1.5999999999999999` -> `2.8`
+- **pricing.input_price_per_1m** | openai/gpt-4.1-nano | `0.09999999999999999` -> `0.2`
+- **pricing.output_price_per_1m** | openai/gpt-4.1-nano | `0.39999999999999997` -> `0.8`
+- **pricing.input_price_per_1m** | openai/gpt-4o | `2.5` -> `4.25`
+- **pricing.output_price_per_1m** | openai/gpt-4o | `10.0` -> `17.0`
+- **pricing.input_price_per_1m** | openai/gpt-4o-2024-05-13 | `5.0` -> `8.75`
+- **pricing.output_price_per_1m** | openai/gpt-4o-2024-05-13 | `15.0` -> `26.25`
+- **pricing.input_price_per_1m** | openai/gpt-4o-mini | `0.15` -> `0.25`
+- **pricing.output_price_per_1m** | openai/gpt-4o-mini | `0.6` -> `1.0`
+- **pricing.input_price_per_1m** | openai/gpt-5.3-codex | `1.75` -> `3.5`
+- **pricing.output_price_per_1m** | openai/gpt-5.3-codex | `14.0` -> `28.0`
+- **pricing.input_price_per_1m** | openai/gpt-5.2-codex | `1.75` -> `3.5`
+- **pricing.output_price_per_1m** | openai/gpt-5.2-codex | `14.0` -> `28.0`
+- **pricing.input_price_per_1m** | openai/gpt-5.1-codex-max | `1.25` -> `2.5`
+- **pricing.output_price_per_1m** | openai/gpt-5.1-codex-max | `10.0` -> `20.0`
+- **pricing.input_price_per_1m** | openai/gpt-5.1-codex | `1.25` -> `2.5`
+- **pricing.output_price_per_1m** | openai/gpt-5.1-codex | `10.0` -> `20.0`
+- **pricing.input_price_per_1m** | openai/gpt-audio | `2.5` -> `32.0`
+- **pricing.output_price_per_1m** | openai/gpt-audio | `10.0` -> `64.0`
+- **pricing.input_price_per_1m** | openai/gpt-audio-mini | `0.6` -> `10.0`
+- **pricing.output_price_per_1m** | openai/gpt-audio-mini | `2.4` -> `20.0`
+- **pricing.input_price_per_1m** | openai/gpt-4o-2024-08-06 | `2.5` -> `3.75`
+- **pricing.output_price_per_1m** | openai/gpt-4o-2024-08-06 | `10.0` -> `15.0`
+- **pricing.input_price_per_1m** | openai/gpt-4o-mini-2024-07-18 | `0.15` -> `0.3`
+- **pricing.output_price_per_1m** | openai/gpt-4o-mini-2024-07-18 | `0.6` -> `1.2`
