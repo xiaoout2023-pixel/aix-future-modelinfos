@@ -1264923,7 +1264923,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108242+00:00"
+    "last_verified": "2026-12-12T23:37:03.730941+00:00"
   },
   "openai/gpt-6.3-astra:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6.3-astra:batch/openrouter/global/2026-12-12",
@@ -1264939,7 +1264939,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108284+00:00"
+    "last_verified": "2026-12-12T23:37:03.730968+00:00"
   },
   "google/gemini-nano-banana-3/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-nano-banana-3/openrouter/global/2026-12-12",
@@ -1264955,7 +1264955,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108288+00:00"
+    "last_verified": "2026-12-12T23:37:03.730972+00:00"
   },
   "meta/muse-ember-1.1:free/openrouter/global/2026-12-12": {
     "pricing_id": "meta/muse-ember-1.1:free/openrouter/global/2026-12-12",
@@ -1264971,7 +1264971,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108290+00:00"
+    "last_verified": "2026-12-12T23:37:03.730999+00:00"
   },
   "qwen/qwen4-35b-a3b/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen4-35b-a3b/openrouter/global/2026-12-12",
@@ -1264987,7 +1264987,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108292+00:00"
+    "last_verified": "2026-12-12T23:37:03.731002+00:00"
   },
   "qwen/qwen4-35b-a3b:tee/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen4-35b-a3b:tee/openrouter/global/2026-12-12",
@@ -1264996,14 +1264996,14 @@
     "market_name": "openrouter",
     "region": "global",
     "valid_from": "2026-12-12",
-    "input_price_per_1m": 0.039,
-    "output_price_per_1m": 0.29,
+    "input_price_per_1m": 0.029,
+    "output_price_per_1m": 0.175,
     "price_per_image": null,
     "source": "https://openrouter.ai/api/v1/models/qwen/qwen4-35b-a3b:tee",
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108294+00:00"
+    "last_verified": "2026-12-12T23:37:03.731004+00:00"
   },
   "minimax/minimax-m4/openrouter/global/2026-12-12": {
     "pricing_id": "minimax/minimax-m4/openrouter/global/2026-12-12",
@@ -1265019,7 +1265019,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108296+00:00"
+    "last_verified": "2026-12-12T23:37:03.731006+00:00"
   },
   "~recursive/flint-latest:free/openrouter/global/2026-12-12": {
     "pricing_id": "~recursive/flint-latest:free/openrouter/global/2026-12-12",
@@ -1265035,7 +1265035,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108298+00:00"
+    "last_verified": "2026-12-12T23:37:03.731008+00:00"
   },
   "recursive/flint-v1.1:free/openrouter/global/2026-12-12": {
     "pricing_id": "recursive/flint-v1.1:free/openrouter/global/2026-12-12",
@@ -1265051,7 +1265051,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108300+00:00"
+    "last_verified": "2026-12-12T23:37:03.731010+00:00"
   },
   "z-ai/glm-5.4/openrouter/global/2026-12-12": {
     "pricing_id": "z-ai/glm-5.4/openrouter/global/2026-12-12",
@@ -1265067,7 +1265067,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108301+00:00"
+    "last_verified": "2026-12-12T23:37:03.731011+00:00"
   },
   "amazon/ergo-1.0/openrouter/global/2026-12-12": {
     "pricing_id": "amazon/ergo-1.0/openrouter/global/2026-12-12",
@@ -1265083,7 +1265083,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108303+00:00"
+    "last_verified": "2026-12-12T23:37:03.731013+00:00"
   },
   "amazon/ergo-1.0:tee/openrouter/global/2026-12-12": {
     "pricing_id": "amazon/ergo-1.0:tee/openrouter/global/2026-12-12",
@@ -1265092,14 +1265092,14 @@
     "market_name": "openrouter",
     "region": "global",
     "valid_from": "2026-12-12",
-    "input_price_per_1m": 0.765,
-    "output_price_per_1m": 2.3850000000000002,
+    "input_price_per_1m": 0.6375000000000001,
+    "output_price_per_1m": 1.9875,
     "price_per_image": null,
     "source": "https://openrouter.ai/api/v1/models/amazon/ergo-1.0:tee",
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108307+00:00"
+    "last_verified": "2026-12-12T23:37:03.731014+00:00"
   },
   "scaledown/toolcall:free/openrouter/global/2026-12-12": {
     "pricing_id": "scaledown/toolcall:free/openrouter/global/2026-12-12",
@@ -1265115,7 +1265115,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108309+00:00"
+    "last_verified": "2026-12-12T23:37:03.731016+00:00"
   },
   "~google/gemini-hydrogen-latest/openrouter/global/2026-12-12": {
     "pricing_id": "~google/gemini-hydrogen-latest/openrouter/global/2026-12-12",
@@ -1265131,7 +1265131,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108310+00:00"
+    "last_verified": "2026-12-12T23:37:03.731021+00:00"
   },
   "~google/gemini-carbon-latest/openrouter/global/2026-12-12": {
     "pricing_id": "~google/gemini-carbon-latest/openrouter/global/2026-12-12",
@@ -1265147,7 +1265147,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108311+00:00"
+    "last_verified": "2026-12-12T23:37:03.731022+00:00"
   },
   "~google/gemini-neon-latest/openrouter/global/2026-12-12": {
     "pricing_id": "~google/gemini-neon-latest/openrouter/global/2026-12-12",
@@ -1265163,7 +1265163,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108313+00:00"
+    "last_verified": "2026-12-12T23:37:03.731024+00:00"
   },
   "~moonshotai/kimi-pro-latest/openrouter/global/2026-12-12": {
     "pricing_id": "~moonshotai/kimi-pro-latest/openrouter/global/2026-12-12",
@@ -1265179,7 +1265179,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108314+00:00"
+    "last_verified": "2026-12-12T23:37:03.731025+00:00"
   },
   "stepfun/step-5/openrouter/global/2026-12-12": {
     "pricing_id": "stepfun/step-5/openrouter/global/2026-12-12",
@@ -1265195,7 +1265195,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108316+00:00"
+    "last_verified": "2026-12-12T23:37:03.731027+00:00"
   },
   "inclusionai/lingsante-3.1-air-vl/openrouter/global/2026-12-12": {
     "pricing_id": "inclusionai/lingsante-3.1-air-vl/openrouter/global/2026-12-12",
@@ -1265211,7 +1265211,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108317+00:00"
+    "last_verified": "2026-12-12T23:37:03.731028+00:00"
   },
   "inclusionai/ling-3.2-air/openrouter/global/2026-12-12": {
     "pricing_id": "inclusionai/ling-3.2-air/openrouter/global/2026-12-12",
@@ -1265227,7 +1265227,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108319+00:00"
+    "last_verified": "2026-12-12T23:37:03.731030+00:00"
   },
   "upstage/solar-mini-4-5/openrouter/global/2026-12-12": {
     "pricing_id": "upstage/solar-mini-4-5/openrouter/global/2026-12-12",
@@ -1265243,7 +1265243,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108321+00:00"
+    "last_verified": "2026-12-12T23:37:03.731031+00:00"
   },
   "upstage/solar-pro-4-contributor/openrouter/global/2026-12-12": {
     "pricing_id": "upstage/solar-pro-4-contributor/openrouter/global/2026-12-12",
@@ -1265259,7 +1265259,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108325+00:00"
+    "last_verified": "2026-12-12T23:37:03.731033+00:00"
   },
   "xiaomi/mimo-v2.6-flash-mopd/openrouter/global/2026-12-12": {
     "pricing_id": "xiaomi/mimo-v2.6-flash-mopd/openrouter/global/2026-12-12",
@@ -1265275,7 +1265275,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108327+00:00"
+    "last_verified": "2026-12-12T23:37:03.731035+00:00"
   },
   "thinkingmachines/inkling-2-mini/openrouter/global/2026-12-12": {
     "pricing_id": "thinkingmachines/inkling-2-mini/openrouter/global/2026-12-12",
@@ -1265291,7 +1265291,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108328+00:00"
+    "last_verified": "2026-12-12T23:37:03.731038+00:00"
   },
   "thinkingmachines/inkling-2-mini:tee/openrouter/global/2026-12-12": {
     "pricing_id": "thinkingmachines/inkling-2-mini:tee/openrouter/global/2026-12-12",
@@ -1265307,7 +1265307,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108330+00:00"
+    "last_verified": "2026-12-12T23:37:03.731040+00:00"
   },
   "radixark/daisyrose-27b/openrouter/global/2026-12-12": {
     "pricing_id": "radixark/daisyrose-27b/openrouter/global/2026-12-12",
@@ -1265323,7 +1265323,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108331+00:00"
+    "last_verified": "2026-12-12T23:37:03.731041+00:00"
   },
   "mistralai/pixtral-large-2502/openrouter/global/2026-12-12": {
     "pricing_id": "mistralai/pixtral-large-2502/openrouter/global/2026-12-12",
@@ -1265339,7 +1265339,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108333+00:00"
+    "last_verified": "2026-12-12T23:37:03.731043+00:00"
   },
   "google/gemini-4-neon/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-4-neon/openrouter/global/2026-12-12",
@@ -1265355,7 +1265355,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108334+00:00"
+    "last_verified": "2026-12-12T23:37:03.731044+00:00"
   },
   "google/gemini-4-neon:batch/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-4-neon:batch/openrouter/global/2026-12-12",
@@ -1265371,7 +1265371,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108338+00:00"
+    "last_verified": "2026-12-12T23:37:03.731046+00:00"
   },
   "openai/gpt-6.2-astra-pro/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6.2-astra-pro/openrouter/global/2026-12-12",
@@ -1265387,7 +1265387,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108340+00:00"
+    "last_verified": "2026-12-12T23:37:03.731047+00:00"
   },
   "openai/gpt-6.2-astra-pro:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6.2-astra-pro:batch/openrouter/global/2026-12-12",
@@ -1265403,7 +1265403,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108341+00:00"
+    "last_verified": "2026-12-12T23:37:03.731049+00:00"
   },
   "openai/gpt-6.2-astra/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6.2-astra/openrouter/global/2026-12-12",
@@ -1265419,7 +1265419,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108345+00:00"
+    "last_verified": "2026-12-12T23:37:03.731054+00:00"
   },
   "openai/gpt-6.2-astra:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6.2-astra:batch/openrouter/global/2026-12-12",
@@ -1265435,7 +1265435,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108347+00:00"
+    "last_verified": "2026-12-12T23:37:03.731055+00:00"
   },
   "openai/gpt-6.2-sol-pro/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6.2-sol-pro/openrouter/global/2026-12-12",
@@ -1265451,7 +1265451,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108348+00:00"
+    "last_verified": "2026-12-12T23:37:03.731058+00:00"
   },
   "openai/gpt-6.2-sol-pro:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6.2-sol-pro:batch/openrouter/global/2026-12-12",
@@ -1265467,7 +1265467,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108350+00:00"
+    "last_verified": "2026-12-12T23:37:03.731060+00:00"
   },
   "openai/gpt-6.2-sol/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6.2-sol/openrouter/global/2026-12-12",
@@ -1265483,7 +1265483,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108351+00:00"
+    "last_verified": "2026-12-12T23:37:03.731061+00:00"
   },
   "openai/gpt-6.2-sol:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6.2-sol:batch/openrouter/global/2026-12-12",
@@ -1265499,7 +1265499,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108353+00:00"
+    "last_verified": "2026-12-12T23:37:03.731063+00:00"
   },
   "tencent/hy4-flash/openrouter/global/2026-12-12": {
     "pricing_id": "tencent/hy4-flash/openrouter/global/2026-12-12",
@@ -1265515,7 +1265515,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108354+00:00"
+    "last_verified": "2026-12-12T23:37:03.731064+00:00"
   },
   "qwen/qwen4-max/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen4-max/openrouter/global/2026-12-12",
@@ -1265531,7 +1265531,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108356+00:00"
+    "last_verified": "2026-12-12T23:37:03.731066+00:00"
   },
   "inclusionai/ling-3.2-flash/openrouter/global/2026-12-12": {
     "pricing_id": "inclusionai/ling-3.2-flash/openrouter/global/2026-12-12",
@@ -1265547,7 +1265547,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108359+00:00"
+    "last_verified": "2026-12-12T23:37:03.731067+00:00"
   },
   "google/gemini-4-hydrogen/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-4-hydrogen/openrouter/global/2026-12-12",
@@ -1265563,7 +1265563,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108360+00:00"
+    "last_verified": "2026-12-12T23:37:03.731069+00:00"
   },
   "google/gemini-4-hydrogen:batch/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-4-hydrogen:batch/openrouter/global/2026-12-12",
@@ -1265579,7 +1265579,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108363+00:00"
+    "last_verified": "2026-12-12T23:37:03.731070+00:00"
   },
   "baidu/ernie-5.5-flash-preview/openrouter/global/2026-12-12": {
     "pricing_id": "baidu/ernie-5.5-flash-preview/openrouter/global/2026-12-12",
@@ -1265595,7 +1265595,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108365+00:00"
+    "last_verified": "2026-12-12T23:37:03.731072+00:00"
   },
   "baidu/ernie-light-dt-1.0-intl/openrouter/global/2026-12-12": {
     "pricing_id": "baidu/ernie-light-dt-1.0-intl/openrouter/global/2026-12-12",
@@ -1265611,7 +1265611,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108367+00:00"
+    "last_verified": "2026-12-12T23:37:03.731080+00:00"
   },
   "google/gemini-4-carbon/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-4-carbon/openrouter/global/2026-12-12",
@@ -1265627,7 +1265627,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108368+00:00"
+    "last_verified": "2026-12-12T23:37:03.731082+00:00"
   },
   "google/gemini-4-carbon:batch/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-4-carbon:batch/openrouter/global/2026-12-12",
@@ -1265643,7 +1265643,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108369+00:00"
+    "last_verified": "2026-12-12T23:37:03.731083+00:00"
   },
   "thinkingmachines/inkling-2-small/openrouter/global/2026-12-12": {
     "pricing_id": "thinkingmachines/inkling-2-small/openrouter/global/2026-12-12",
@@ -1265659,7 +1265659,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108371+00:00"
+    "last_verified": "2026-12-12T23:37:03.731085+00:00"
   },
   "anthropic/claude-fable-5.2/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-fable-5.2/openrouter/global/2026-12-12",
@@ -1265675,7 +1265675,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108372+00:00"
+    "last_verified": "2026-12-12T23:37:03.731086+00:00"
   },
   "anthropic/claude-fable-5.2:batch/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-fable-5.2:batch/openrouter/global/2026-12-12",
@@ -1265691,7 +1265691,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108374+00:00"
+    "last_verified": "2026-12-12T23:37:03.731088+00:00"
   },
   "meta/muse-ember/openrouter/global/2026-12-12": {
     "pricing_id": "meta/muse-ember/openrouter/global/2026-12-12",
@@ -1265707,7 +1265707,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108375+00:00"
+    "last_verified": "2026-12-12T23:37:03.731089+00:00"
   },
   "anthropic/claude-mythos-5.2/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-mythos-5.2/openrouter/global/2026-12-12",
@@ -1265723,7 +1265723,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108377+00:00"
+    "last_verified": "2026-12-12T23:37:03.731090+00:00"
   },
   "liquid/lfm-3-1.7b/openrouter/global/2026-12-12": {
     "pricing_id": "liquid/lfm-3-1.7b/openrouter/global/2026-12-12",
@@ -1265739,7 +1265739,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108380+00:00"
+    "last_verified": "2026-12-12T23:37:03.731092+00:00"
   },
   "liquid/lfm-3-1.7b:free/openrouter/global/2026-12-12": {
     "pricing_id": "liquid/lfm-3-1.7b:free/openrouter/global/2026-12-12",
@@ -1265755,7 +1265755,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108382+00:00"
+    "last_verified": "2026-12-12T23:37:03.731093+00:00"
   },
   "google/gemini-omni-1.2-flash/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-omni-1.2-flash/openrouter/global/2026-12-12",
@@ -1265771,7 +1265771,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108383+00:00"
+    "last_verified": "2026-12-12T23:37:03.731097+00:00"
   },
   "kt/midm-k-3.0-pro/openrouter/global/2026-12-12": {
     "pricing_id": "kt/midm-k-3.0-pro/openrouter/global/2026-12-12",
@@ -1265787,7 +1265787,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108385+00:00"
+    "last_verified": "2026-12-12T23:37:03.731098+00:00"
   },
   "google/gemini-omni-1.1-flash/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-omni-1.1-flash/openrouter/global/2026-12-12",
@@ -1265803,7 +1265803,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108386+00:00"
+    "last_verified": "2026-12-12T23:37:03.731100+00:00"
   },
   "ricursiveai/ripple-65b-preview/openrouter/global/2026-12-12": {
     "pricing_id": "ricursiveai/ripple-65b-preview/openrouter/global/2026-12-12",
@@ -1265819,7 +1265819,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108388+00:00"
+    "last_verified": "2026-12-12T23:37:03.731101+00:00"
   },
   "tencent/hy4/openrouter/global/2026-12-12": {
     "pricing_id": "tencent/hy4/openrouter/global/2026-12-12",
@@ -1265835,7 +1265835,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108389+00:00"
+    "last_verified": "2026-12-12T23:37:03.731103+00:00"
   },
   "motif-technologies/motif-3/openrouter/global/2026-12-12": {
     "pricing_id": "motif-technologies/motif-3/openrouter/global/2026-12-12",
@@ -1265851,7 +1265851,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108391+00:00"
+    "last_verified": "2026-12-12T23:37:03.731105+00:00"
   },
   "z-ai/glm-5.3-flashx-legal/openrouter/global/2026-12-12": {
     "pricing_id": "z-ai/glm-5.3-flashx-legal/openrouter/global/2026-12-12",
@@ -1265867,7 +1265867,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108392+00:00"
+    "last_verified": "2026-12-12T23:37:03.731106+00:00"
   },
   "openai/gpt-5.6-cyber/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.6-cyber/openrouter/global/2026-12-12",
@@ -1265883,7 +1265883,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108394+00:00"
+    "last_verified": "2026-12-12T23:37:03.731108+00:00"
   },
   "anthropic/claude-mythos-5/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-mythos-5/openrouter/global/2026-12-12",
@@ -1265899,7 +1265899,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108397+00:00"
+    "last_verified": "2026-12-12T23:37:03.731110+00:00"
   },
   "anthropic/claude-mythos-5.1/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-mythos-5.1/openrouter/global/2026-12-12",
@@ -1265915,7 +1265915,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108398+00:00"
+    "last_verified": "2026-12-12T23:37:03.731111+00:00"
   },
   "particle-ai/particle-1/openrouter/global/2026-12-12": {
     "pricing_id": "particle-ai/particle-1/openrouter/global/2026-12-12",
@@ -1265931,7 +1265931,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108400+00:00"
+    "last_verified": "2026-12-12T23:37:03.731115+00:00"
   },
   "openai/gpt-6.1-terra-pro/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6.1-terra-pro/openrouter/global/2026-12-12",
@@ -1265947,7 +1265947,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108401+00:00"
+    "last_verified": "2026-12-12T23:37:03.731116+00:00"
   },
   "openai/gpt-6.1-terra-pro:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6.1-terra-pro:batch/openrouter/global/2026-12-12",
@@ -1265963,7 +1265963,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108403+00:00"
+    "last_verified": "2026-12-12T23:37:03.731118+00:00"
   },
   "openai/gpt-6.1-terra/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6.1-terra/openrouter/global/2026-12-12",
@@ -1265979,7 +1265979,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108404+00:00"
+    "last_verified": "2026-12-12T23:37:03.731119+00:00"
   },
   "openai/gpt-6.1-terra:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6.1-terra:batch/openrouter/global/2026-12-12",
@@ -1265995,7 +1265995,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108406+00:00"
+    "last_verified": "2026-12-12T23:37:03.731121+00:00"
   },
   "moonshotai/kimi-k3.1-pro/openrouter/global/2026-12-12": {
     "pricing_id": "moonshotai/kimi-k3.1-pro/openrouter/global/2026-12-12",
@@ -1266011,7 +1266011,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108407+00:00"
+    "last_verified": "2026-12-12T23:37:03.731122+00:00"
   },
   "moonshotai/kimi-k3.1-pro:batch/openrouter/global/2026-12-12": {
     "pricing_id": "moonshotai/kimi-k3.1-pro:batch/openrouter/global/2026-12-12",
@@ -1266027,7 +1266027,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108409+00:00"
+    "last_verified": "2026-12-12T23:37:03.731124+00:00"
   },
   "minimax/minimax-m3.1-flash/openrouter/global/2026-12-12": {
     "pricing_id": "minimax/minimax-m3.1-flash/openrouter/global/2026-12-12",
@@ -1266043,7 +1266043,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108410+00:00"
+    "last_verified": "2026-12-12T23:37:03.731125+00:00"
   },
   "deepseek/deepseek-v4.1-flash-1017/openrouter/global/2026-12-12": {
     "pricing_id": "deepseek/deepseek-v4.1-flash-1017/openrouter/global/2026-12-12",
@@ -1266052,14 +1266052,14 @@
     "market_name": "openrouter",
     "region": "global",
     "valid_from": "2026-12-12",
-    "input_price_per_1m": 0.045,
-    "output_price_per_1m": 0.25,
+    "input_price_per_1m": 0.15,
+    "output_price_per_1m": 0.6,
     "price_per_image": null,
     "source": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1017",
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108413+00:00"
+    "last_verified": "2026-12-12T23:37:03.731127+00:00"
   },
   "deepseek/deepseek-v4.1-flash-1017:batch/openrouter/global/2026-12-12": {
     "pricing_id": "deepseek/deepseek-v4.1-flash-1017:batch/openrouter/global/2026-12-12",
@@ -1266075,7 +1266075,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108415+00:00"
+    "last_verified": "2026-12-12T23:37:03.731128+00:00"
   },
   "deepseek/deepseek-v4.1-flash-1017:tee/openrouter/global/2026-12-12": {
     "pricing_id": "deepseek/deepseek-v4.1-flash-1017:tee/openrouter/global/2026-12-12",
@@ -1266091,7 +1266091,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108416+00:00"
+    "last_verified": "2026-12-12T23:37:03.731131+00:00"
   },
   "elorian/glimpse/openrouter/global/2026-12-12": {
     "pricing_id": "elorian/glimpse/openrouter/global/2026-12-12",
@@ -1266107,7 +1266107,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108418+00:00"
+    "last_verified": "2026-12-12T23:37:03.731133+00:00"
   },
   "reflection/beam-1.0-501b-a23b/openrouter/global/2026-12-12": {
     "pricing_id": "reflection/beam-1.0-501b-a23b/openrouter/global/2026-12-12",
@@ -1266123,7 +1266123,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108419+00:00"
+    "last_verified": "2026-12-12T23:37:03.731134+00:00"
   },
   "prism-ml/ternary-bonsai-2-9b/openrouter/global/2026-12-12": {
     "pricing_id": "prism-ml/ternary-bonsai-2-9b/openrouter/global/2026-12-12",
@@ -1266139,7 +1266139,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108420+00:00"
+    "last_verified": "2026-12-12T23:37:03.731136+00:00"
   },
   "meta/muse-spark-open/openrouter/global/2026-12-12": {
     "pricing_id": "meta/muse-spark-open/openrouter/global/2026-12-12",
@@ -1266155,7 +1266155,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108422+00:00"
+    "last_verified": "2026-12-12T23:37:03.731137+00:00"
   },
   "nvidia/nemotron-3.5-super-vl/openrouter/global/2026-12-12": {
     "pricing_id": "nvidia/nemotron-3.5-super-vl/openrouter/global/2026-12-12",
@@ -1266171,7 +1266171,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108423+00:00"
+    "last_verified": "2026-12-12T23:37:03.731138+00:00"
   },
   "nvidia/nemotron-3.5-super-vl:free/openrouter/global/2026-12-12": {
     "pricing_id": "nvidia/nemotron-3.5-super-vl:free/openrouter/global/2026-12-12",
@@ -1266187,7 +1266187,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108427+00:00"
+    "last_verified": "2026-12-12T23:37:03.731140+00:00"
   },
   "liquid/lfm-2.5-24b-a2b/openrouter/global/2026-12-12": {
     "pricing_id": "liquid/lfm-2.5-24b-a2b/openrouter/global/2026-12-12",
@@ -1266203,7 +1266203,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108428+00:00"
+    "last_verified": "2026-12-12T23:37:03.731142+00:00"
   },
   "google/gemini-4-argon/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-4-argon/openrouter/global/2026-12-12",
@@ -1266219,7 +1266219,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108431+00:00"
+    "last_verified": "2026-12-12T23:37:03.731143+00:00"
   },
   "google/gemini-4-argon:batch/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-4-argon:batch/openrouter/global/2026-12-12",
@@ -1266235,7 +1266235,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108433+00:00"
+    "last_verified": "2026-12-12T23:37:03.731147+00:00"
   },
   "scaledown/summarize/openrouter/global/2026-12-12": {
     "pricing_id": "scaledown/summarize/openrouter/global/2026-12-12",
@@ -1266251,7 +1266251,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108434+00:00"
+    "last_verified": "2026-12-12T23:37:03.731150+00:00"
   },
   "scaledown/extract/openrouter/global/2026-12-12": {
     "pricing_id": "scaledown/extract/openrouter/global/2026-12-12",
@@ -1266267,7 +1266267,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108435+00:00"
+    "last_verified": "2026-12-12T23:37:03.731152+00:00"
   },
   "meta/muse-wonder/openrouter/global/2026-12-12": {
     "pricing_id": "meta/muse-wonder/openrouter/global/2026-12-12",
@@ -1266283,7 +1266283,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108436+00:00"
+    "last_verified": "2026-12-12T23:37:03.731153+00:00"
   },
   "anthropic/claude-haiku-5.5/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-haiku-5.5/openrouter/global/2026-12-12",
@@ -1266299,7 +1266299,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108438+00:00"
+    "last_verified": "2026-12-12T23:37:03.731154+00:00"
   },
   "anthropic/claude-haiku-5.5:batch/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-haiku-5.5:batch/openrouter/global/2026-12-12",
@@ -1266315,7 +1266315,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108440+00:00"
+    "last_verified": "2026-12-12T23:37:03.731156+00:00"
   },
   "google/gemini-nano-banana-2.1/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-nano-banana-2.1/openrouter/global/2026-12-12",
@@ -1266331,7 +1266331,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108441+00:00"
+    "last_verified": "2026-12-12T23:37:03.731157+00:00"
   },
   "google/gemini-nano-banana-2.1:batch/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-nano-banana-2.1:batch/openrouter/global/2026-12-12",
@@ -1266347,7 +1266347,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108443+00:00"
+    "last_verified": "2026-12-12T23:37:03.731159+00:00"
   },
   "mistralai/mistral-large-4-0/openrouter/global/2026-12-12": {
     "pricing_id": "mistralai/mistral-large-4-0/openrouter/global/2026-12-12",
@@ -1266363,7 +1266363,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108444+00:00"
+    "last_verified": "2026-12-12T23:37:03.731160+00:00"
   },
   "inclusionai/ling-3.1-flash/openrouter/global/2026-12-12": {
     "pricing_id": "inclusionai/ling-3.1-flash/openrouter/global/2026-12-12",
@@ -1266379,7 +1266379,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108447+00:00"
+    "last_verified": "2026-12-12T23:37:03.731161+00:00"
   },
   "openai/gpt-6.1-sol-pro/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6.1-sol-pro/openrouter/global/2026-12-12",
@@ -1266395,7 +1266395,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108449+00:00"
+    "last_verified": "2026-12-12T23:37:03.731163+00:00"
   },
   "openai/gpt-6.1-sol-pro:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6.1-sol-pro:batch/openrouter/global/2026-12-12",
@@ -1266411,7 +1266411,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108450+00:00"
+    "last_verified": "2026-12-12T23:37:03.731164+00:00"
   },
   "openai/gpt-6.1-sol/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6.1-sol/openrouter/global/2026-12-12",
@@ -1266427,7 +1266427,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108451+00:00"
+    "last_verified": "2026-12-12T23:37:03.731165+00:00"
   },
   "openai/gpt-6.1-sol:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6.1-sol:batch/openrouter/global/2026-12-12",
@@ -1266443,7 +1266443,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108453+00:00"
+    "last_verified": "2026-12-12T23:37:03.731167+00:00"
   },
   "anthropic/claude-sonnet-5.5/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-sonnet-5.5/openrouter/global/2026-12-12",
@@ -1266459,7 +1266459,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108454+00:00"
+    "last_verified": "2026-12-12T23:37:03.731168+00:00"
   },
   "anthropic/claude-sonnet-5.5:batch/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-sonnet-5.5:batch/openrouter/global/2026-12-12",
@@ -1266475,7 +1266475,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108455+00:00"
+    "last_verified": "2026-12-12T23:37:03.731169+00:00"
   },
   "perceptron/perceptron-mk1.5/openrouter/global/2026-12-12": {
     "pricing_id": "perceptron/perceptron-mk1.5/openrouter/global/2026-12-12",
@@ -1266491,7 +1266491,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108456+00:00"
+    "last_verified": "2026-12-12T23:37:03.731171+00:00"
   },
   "fireworks/ember-1/openrouter/global/2026-12-12": {
     "pricing_id": "fireworks/ember-1/openrouter/global/2026-12-12",
@@ -1266507,7 +1266507,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108458+00:00"
+    "last_verified": "2026-12-12T23:37:03.731172+00:00"
   },
   "z-ai/glm-5.3-prime/openrouter/global/2026-12-12": {
     "pricing_id": "z-ai/glm-5.3-prime/openrouter/global/2026-12-12",
@@ -1266523,7 +1266523,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108459+00:00"
+    "last_verified": "2026-12-12T23:37:03.731173+00:00"
   },
   "qwen/qwen3.8-max-prime/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.8-max-prime/openrouter/global/2026-12-12",
@@ -1266539,7 +1266539,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108462+00:00"
+    "last_verified": "2026-12-12T23:37:03.731175+00:00"
   },
   "aion-labs/aion-3.5-mini/openrouter/global/2026-12-12": {
     "pricing_id": "aion-labs/aion-3.5-mini/openrouter/global/2026-12-12",
@@ -1266555,7 +1266555,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108464+00:00"
+    "last_verified": "2026-12-12T23:37:03.731176+00:00"
   },
   "aion-labs/aion-3.5/openrouter/global/2026-12-12": {
     "pricing_id": "aion-labs/aion-3.5/openrouter/global/2026-12-12",
@@ -1266571,7 +1266571,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108465+00:00"
+    "last_verified": "2026-12-12T23:37:03.731177+00:00"
   },
   "cohere/command-a-plus/openrouter/global/2026-12-12": {
     "pricing_id": "cohere/command-a-plus/openrouter/global/2026-12-12",
@@ -1266587,7 +1266587,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108467+00:00"
+    "last_verified": "2026-12-12T23:37:03.731179+00:00"
   },
   "openai/gpt-6-luna-pro/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6-luna-pro/openrouter/global/2026-12-12",
@@ -1266603,7 +1266603,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108468+00:00"
+    "last_verified": "2026-12-12T23:37:03.731180+00:00"
   },
   "openai/gpt-6-luna-pro:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6-luna-pro:batch/openrouter/global/2026-12-12",
@@ -1266619,7 +1266619,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108469+00:00"
+    "last_verified": "2026-12-12T23:37:03.731181+00:00"
   },
   "openai/gpt-6-luna/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6-luna/openrouter/global/2026-12-12",
@@ -1266635,7 +1266635,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108470+00:00"
+    "last_verified": "2026-12-12T23:37:03.731183+00:00"
   },
   "openai/gpt-6-luna:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6-luna:batch/openrouter/global/2026-12-12",
@@ -1266651,7 +1266651,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108472+00:00"
+    "last_verified": "2026-12-12T23:37:03.731184+00:00"
   },
   "openai/gpt-6-sol-pro/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6-sol-pro/openrouter/global/2026-12-12",
@@ -1266667,7 +1266667,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108473+00:00"
+    "last_verified": "2026-12-12T23:37:03.731185+00:00"
   },
   "openai/gpt-6-sol-pro:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6-sol-pro:batch/openrouter/global/2026-12-12",
@@ -1266683,7 +1266683,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108474+00:00"
+    "last_verified": "2026-12-12T23:37:03.731187+00:00"
   },
   "openai/gpt-6-sol/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6-sol/openrouter/global/2026-12-12",
@@ -1266699,7 +1266699,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108477+00:00"
+    "last_verified": "2026-12-12T23:37:03.731188+00:00"
   },
   "openai/gpt-6-sol:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6-sol:batch/openrouter/global/2026-12-12",
@@ -1266715,7 +1266715,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108479+00:00"
+    "last_verified": "2026-12-12T23:37:03.731189+00:00"
   },
   "anthropic/claude-opus-5.5/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-opus-5.5/openrouter/global/2026-12-12",
@@ -1266731,7 +1266731,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108480+00:00"
+    "last_verified": "2026-12-12T23:37:03.731190+00:00"
   },
   "anthropic/claude-opus-5.5:batch/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-opus-5.5:batch/openrouter/global/2026-12-12",
@@ -1266747,7 +1266747,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108482+00:00"
+    "last_verified": "2026-12-12T23:37:03.731192+00:00"
   },
   "xiaomi/mimo-v2.6-pro-ultraspeed/openrouter/global/2026-12-12": {
     "pricing_id": "xiaomi/mimo-v2.6-pro-ultraspeed/openrouter/global/2026-12-12",
@@ -1266763,7 +1266763,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108483+00:00"
+    "last_verified": "2026-12-12T23:37:03.731193+00:00"
   },
   "xiaomi/mimo-v2.6-flash/openrouter/global/2026-12-12": {
     "pricing_id": "xiaomi/mimo-v2.6-flash/openrouter/global/2026-12-12",
@@ -1266779,7 +1266779,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108484+00:00"
+    "last_verified": "2026-12-12T23:37:03.731194+00:00"
   },
   "xiaomi/mimo-v2.6-pro/openrouter/global/2026-12-12": {
     "pricing_id": "xiaomi/mimo-v2.6-pro/openrouter/global/2026-12-12",
@@ -1266795,7 +1266795,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108485+00:00"
+    "last_verified": "2026-12-12T23:37:03.731196+00:00"
   },
   "x-ai/grok-4.7/openrouter/global/2026-12-12": {
     "pricing_id": "x-ai/grok-4.7/openrouter/global/2026-12-12",
@@ -1266811,7 +1266811,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108487+00:00"
+    "last_verified": "2026-12-12T23:37:03.731197+00:00"
   },
   "x-ai/grok-4.7:batch/openrouter/global/2026-12-12": {
     "pricing_id": "x-ai/grok-4.7:batch/openrouter/global/2026-12-12",
@@ -1266827,7 +1266827,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108488+00:00"
+    "last_verified": "2026-12-12T23:37:03.731198+00:00"
   },
   "qwen/qwen3.8-omni-flash/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.8-omni-flash/openrouter/global/2026-12-12",
@@ -1266843,7 +1266843,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108489+00:00"
+    "last_verified": "2026-12-12T23:37:03.731200+00:00"
   },
   "prism-ml/ternary-bonsai-2-27b/openrouter/global/2026-12-12": {
     "pricing_id": "prism-ml/ternary-bonsai-2-27b/openrouter/global/2026-12-12",
@@ -1266859,7 +1266859,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108493+00:00"
+    "last_verified": "2026-12-12T23:37:03.731201+00:00"
   },
   "z-ai/glm-5.3-flashx/openrouter/global/2026-12-12": {
     "pricing_id": "z-ai/glm-5.3-flashx/openrouter/global/2026-12-12",
@@ -1266875,7 +1266875,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108494+00:00"
+    "last_verified": "2026-12-12T23:37:03.731203+00:00"
   },
   "~deepseek/deepseek-pro-latest/openrouter/global/2026-12-12": {
     "pricing_id": "~deepseek/deepseek-pro-latest/openrouter/global/2026-12-12",
@@ -1266891,7 +1266891,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108495+00:00"
+    "last_verified": "2026-12-12T23:37:03.731204+00:00"
   },
   "~deepseek/deepseek-flash-latest/openrouter/global/2026-12-12": {
     "pricing_id": "~deepseek/deepseek-flash-latest/openrouter/global/2026-12-12",
@@ -1266907,7 +1266907,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108497+00:00"
+    "last_verified": "2026-12-12T23:37:03.731205+00:00"
   },
   "~deepseek/deepseek-flash-latest:tee/openrouter/global/2026-12-12": {
     "pricing_id": "~deepseek/deepseek-flash-latest:tee/openrouter/global/2026-12-12",
@@ -1266923,7 +1266923,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108498+00:00"
+    "last_verified": "2026-12-12T23:37:03.731206+00:00"
   },
   "inference-net/schematron-v2-turbo/openrouter/global/2026-12-12": {
     "pricing_id": "inference-net/schematron-v2-turbo/openrouter/global/2026-12-12",
@@ -1266939,7 +1266939,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108499+00:00"
+    "last_verified": "2026-12-12T23:37:03.731208+00:00"
   },
   "inference-net/schematron-v2-small/openrouter/global/2026-12-12": {
     "pricing_id": "inference-net/schematron-v2-small/openrouter/global/2026-12-12",
@@ -1266955,7 +1266955,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108501+00:00"
+    "last_verified": "2026-12-12T23:37:03.731209+00:00"
   },
   "~openai/gpt-astra-latest/openrouter/global/2026-12-12": {
     "pricing_id": "~openai/gpt-astra-latest/openrouter/global/2026-12-12",
@@ -1266971,7 +1266971,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108502+00:00"
+    "last_verified": "2026-12-12T23:37:03.731210+00:00"
   },
   "~openai/gpt-sol-latest/openrouter/global/2026-12-12": {
     "pricing_id": "~openai/gpt-sol-latest/openrouter/global/2026-12-12",
@@ -1266987,7 +1266987,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108503+00:00"
+    "last_verified": "2026-12-12T23:37:03.731212+00:00"
   },
   "~openai/gpt-terra-latest/openrouter/global/2026-12-12": {
     "pricing_id": "~openai/gpt-terra-latest/openrouter/global/2026-12-12",
@@ -1267003,7 +1267003,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108505+00:00"
+    "last_verified": "2026-12-12T23:37:03.731213+00:00"
   },
   "~openai/gpt-luna-latest/openrouter/global/2026-12-12": {
     "pricing_id": "~openai/gpt-luna-latest/openrouter/global/2026-12-12",
@@ -1267019,7 +1267019,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108515+00:00"
+    "last_verified": "2026-12-12T23:37:03.731214+00:00"
   },
   "sakana/fugu-ultra-v2/openrouter/global/2026-12-12": {
     "pricing_id": "sakana/fugu-ultra-v2/openrouter/global/2026-12-12",
@@ -1267035,7 +1267035,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108516+00:00"
+    "last_verified": "2026-12-12T23:37:03.731216+00:00"
   },
   "sakana/fugu-max/openrouter/global/2026-12-12": {
     "pricing_id": "sakana/fugu-max/openrouter/global/2026-12-12",
@@ -1267051,7 +1267051,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108518+00:00"
+    "last_verified": "2026-12-12T23:37:03.731219+00:00"
   },
   "inclusionai/ling-3.0-flash-vl/openrouter/global/2026-12-12": {
     "pricing_id": "inclusionai/ling-3.0-flash-vl/openrouter/global/2026-12-12",
@@ -1267067,7 +1267067,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108519+00:00"
+    "last_verified": "2026-12-12T23:37:03.731222+00:00"
   },
   "deepseek/deepseek-v4.1-flash/openrouter/global/2026-12-12": {
     "pricing_id": "deepseek/deepseek-v4.1-flash/openrouter/global/2026-12-12",
@@ -1267076,14 +1267076,14 @@
     "market_name": "openrouter",
     "region": "global",
     "valid_from": "2026-12-12",
-    "input_price_per_1m": 0.049999999999999996,
-    "output_price_per_1m": 0.48,
+    "input_price_per_1m": 0.15,
+    "output_price_per_1m": 0.19999999999999998,
     "price_per_image": null,
     "source": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash",
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108520+00:00"
+    "last_verified": "2026-12-12T23:37:03.731224+00:00"
   },
   "deepseek/deepseek-v4.1-flash:batch/openrouter/global/2026-12-12": {
     "pricing_id": "deepseek/deepseek-v4.1-flash:batch/openrouter/global/2026-12-12",
@@ -1267099,7 +1267099,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108521+00:00"
+    "last_verified": "2026-12-12T23:37:03.731225+00:00"
   },
   "openai/gpt-6-astra/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6-astra/openrouter/global/2026-12-12",
@@ -1267115,7 +1267115,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108523+00:00"
+    "last_verified": "2026-12-12T23:37:03.731227+00:00"
   },
   "openai/gpt-6-astra:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6-astra:batch/openrouter/global/2026-12-12",
@@ -1267131,7 +1267131,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108524+00:00"
+    "last_verified": "2026-12-12T23:37:03.731228+00:00"
   },
   "openai/gpt-6-astra-pro/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6-astra-pro/openrouter/global/2026-12-12",
@@ -1267147,7 +1267147,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108525+00:00"
+    "last_verified": "2026-12-12T23:37:03.731230+00:00"
   },
   "openai/gpt-6-astra-pro:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-6-astra-pro:batch/openrouter/global/2026-12-12",
@@ -1267163,7 +1267163,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108527+00:00"
+    "last_verified": "2026-12-12T23:37:03.731231+00:00"
   },
   "qwen/qwen3.8-max-0902/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.8-max-0902/openrouter/global/2026-12-12",
@@ -1267179,7 +1267179,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108530+00:00"
+    "last_verified": "2026-12-12T23:37:03.731232+00:00"
   },
   "qwen/qwen3.8-max-0902:batch/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.8-max-0902:batch/openrouter/global/2026-12-12",
@@ -1267195,7 +1267195,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108531+00:00"
+    "last_verified": "2026-12-12T23:37:03.731233+00:00"
   },
   "meta/muse-spark-1.3-contributor/openrouter/global/2026-12-12": {
     "pricing_id": "meta/muse-spark-1.3-contributor/openrouter/global/2026-12-12",
@@ -1267211,7 +1267211,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108533+00:00"
+    "last_verified": "2026-12-12T23:37:03.731237+00:00"
   },
   "meta/muse-spark-1.3/openrouter/global/2026-12-12": {
     "pricing_id": "meta/muse-spark-1.3/openrouter/global/2026-12-12",
@@ -1267227,7 +1267227,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108534+00:00"
+    "last_verified": "2026-12-12T23:37:03.731238+00:00"
   },
   "google/gemini-3.8-flash/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-3.8-flash/openrouter/global/2026-12-12",
@@ -1267243,7 +1267243,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108535+00:00"
+    "last_verified": "2026-12-12T23:37:03.731239+00:00"
   },
   "google/gemini-3.8-flash:batch/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-3.8-flash:batch/openrouter/global/2026-12-12",
@@ -1267259,7 +1267259,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108537+00:00"
+    "last_verified": "2026-12-12T23:37:03.731241+00:00"
   },
   "anthropic/claude-fable-5.1/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-fable-5.1/openrouter/global/2026-12-12",
@@ -1267275,7 +1267275,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108538+00:00"
+    "last_verified": "2026-12-12T23:37:03.731242+00:00"
   },
   "anthropic/claude-fable-5.1:batch/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-fable-5.1:batch/openrouter/global/2026-12-12",
@@ -1267291,7 +1267291,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108539+00:00"
+    "last_verified": "2026-12-12T23:37:03.731243+00:00"
   },
   "ibm-granite/granite-4.2-8b/openrouter/global/2026-12-12": {
     "pricing_id": "ibm-granite/granite-4.2-8b/openrouter/global/2026-12-12",
@@ -1267307,7 +1267307,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108540+00:00"
+    "last_verified": "2026-12-12T23:37:03.731245+00:00"
   },
   "~z-ai/glm-flash-latest/openrouter/global/2026-12-12": {
     "pricing_id": "~z-ai/glm-flash-latest/openrouter/global/2026-12-12",
@@ -1267323,7 +1267323,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108542+00:00"
+    "last_verified": "2026-12-12T23:37:03.731246+00:00"
   },
   "~z-ai/glm-flash-latest:tee/openrouter/global/2026-12-12": {
     "pricing_id": "~z-ai/glm-flash-latest:tee/openrouter/global/2026-12-12",
@@ -1267339,7 +1267339,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108545+00:00"
+    "last_verified": "2026-12-12T23:37:03.731247+00:00"
   },
   "qwen/qwen3.8-flash/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.8-flash/openrouter/global/2026-12-12",
@@ -1267355,7 +1267355,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108546+00:00"
+    "last_verified": "2026-12-12T23:37:03.731248+00:00"
   },
   "z-ai/glm-5.3-flash/openrouter/global/2026-12-12": {
     "pricing_id": "z-ai/glm-5.3-flash/openrouter/global/2026-12-12",
@@ -1267371,7 +1267371,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108548+00:00"
+    "last_verified": "2026-12-12T23:37:03.731252+00:00"
   },
   "z-ai/glm-5.3-flash:batch/openrouter/global/2026-12-12": {
     "pricing_id": "z-ai/glm-5.3-flash:batch/openrouter/global/2026-12-12",
@@ -1267387,7 +1267387,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108549+00:00"
+    "last_verified": "2026-12-12T23:37:03.731253+00:00"
   },
   "z-ai/glm-5.3-flash:tee/openrouter/global/2026-12-12": {
     "pricing_id": "z-ai/glm-5.3-flash:tee/openrouter/global/2026-12-12",
@@ -1267403,7 +1267403,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108550+00:00"
+    "last_verified": "2026-12-12T23:37:03.731254+00:00"
   },
   "meta/muse-spark-1.2-contributor/openrouter/global/2026-12-12": {
     "pricing_id": "meta/muse-spark-1.2-contributor/openrouter/global/2026-12-12",
@@ -1267419,7 +1267419,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108552+00:00"
+    "last_verified": "2026-12-12T23:37:03.731256+00:00"
   },
   "deepseek/deepseek-v4-flash-vision-exp/openrouter/global/2026-12-12": {
     "pricing_id": "deepseek/deepseek-v4-flash-vision-exp/openrouter/global/2026-12-12",
@@ -1267435,7 +1267435,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108553+00:00"
+    "last_verified": "2026-12-12T23:37:03.731257+00:00"
   },
   "tencent/hy-mt2-1.8b/openrouter/global/2026-12-12": {
     "pricing_id": "tencent/hy-mt2-1.8b/openrouter/global/2026-12-12",
@@ -1267451,7 +1267451,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108554+00:00"
+    "last_verified": "2026-12-12T23:37:03.731258+00:00"
   },
   "tencent/hy-mt2-30b-a3b/openrouter/global/2026-12-12": {
     "pricing_id": "tencent/hy-mt2-30b-a3b/openrouter/global/2026-12-12",
@@ -1267467,7 +1267467,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108556+00:00"
+    "last_verified": "2026-12-12T23:37:03.731260+00:00"
   },
   "~z-ai/glm-latest/openrouter/global/2026-12-12": {
     "pricing_id": "~z-ai/glm-latest/openrouter/global/2026-12-12",
@@ -1267483,7 +1267483,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108557+00:00"
+    "last_verified": "2026-12-12T23:37:03.731261+00:00"
   },
   "tencent/hy-mt2-7b/openrouter/global/2026-12-12": {
     "pricing_id": "tencent/hy-mt2-7b/openrouter/global/2026-12-12",
@@ -1267499,7 +1267499,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108560+00:00"
+    "last_verified": "2026-12-12T23:37:03.731262+00:00"
   },
   "z-ai/glm-5.3/openrouter/global/2026-12-12": {
     "pricing_id": "z-ai/glm-5.3/openrouter/global/2026-12-12",
@@ -1267515,7 +1267515,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108562+00:00"
+    "last_verified": "2026-12-12T23:37:03.731263+00:00"
   },
   "z-ai/glm-5.3:batch/openrouter/global/2026-12-12": {
     "pricing_id": "z-ai/glm-5.3:batch/openrouter/global/2026-12-12",
@@ -1267531,7 +1267531,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108563+00:00"
+    "last_verified": "2026-12-12T23:37:03.731267+00:00"
   },
   "qwen/qwen3.8-27b/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.8-27b/openrouter/global/2026-12-12",
@@ -1267540,14 +1267540,14 @@
     "market_name": "openrouter",
     "region": "global",
     "valid_from": "2026-12-12",
-    "input_price_per_1m": 0.04,
-    "output_price_per_1m": 1.35,
+    "input_price_per_1m": 0.06,
+    "output_price_per_1m": 1.96,
     "price_per_image": null,
     "source": "https://openrouter.ai/api/v1/models/qwen/qwen3.8-27b",
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108564+00:00"
+    "last_verified": "2026-12-12T23:37:03.731268+00:00"
   },
   "qwen/qwen3.8-27b:batch/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.8-27b:batch/openrouter/global/2026-12-12",
@@ -1267563,7 +1267563,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108566+00:00"
+    "last_verified": "2026-12-12T23:37:03.731269+00:00"
   },
   "qwen/qwen3.8-27b:tee/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.8-27b:tee/openrouter/global/2026-12-12",
@@ -1267579,7 +1267579,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108567+00:00"
+    "last_verified": "2026-12-12T23:37:03.731271+00:00"
   },
   "google/gemini-3.7-flash/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-3.7-flash/openrouter/global/2026-12-12",
@@ -1267595,7 +1267595,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108568+00:00"
+    "last_verified": "2026-12-12T23:37:03.731272+00:00"
   },
   "google/gemini-3.7-flash:batch/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-3.7-flash:batch/openrouter/global/2026-12-12",
@@ -1267611,7 +1267611,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108569+00:00"
+    "last_verified": "2026-12-12T23:37:03.731273+00:00"
   },
   "bytedance-seed/seed-2-1-turbo/openrouter/global/2026-12-12": {
     "pricing_id": "bytedance-seed/seed-2-1-turbo/openrouter/global/2026-12-12",
@@ -1267627,7 +1267627,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108571+00:00"
+    "last_verified": "2026-12-12T23:37:03.731274+00:00"
   },
   "qwen/qwen3.8-2.4t-a95b/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.8-2.4t-a95b/openrouter/global/2026-12-12",
@@ -1267643,7 +1267643,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108572+00:00"
+    "last_verified": "2026-12-12T23:37:03.731276+00:00"
   },
   "deepseek/deepseek-v4-pro-0813/openrouter/global/2026-12-12": {
     "pricing_id": "deepseek/deepseek-v4-pro-0813/openrouter/global/2026-12-12",
@@ -1267659,7 +1267659,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108575+00:00"
+    "last_verified": "2026-12-12T23:37:03.731277+00:00"
   },
   "x-ai/grok-4.6/openrouter/global/2026-12-12": {
     "pricing_id": "x-ai/grok-4.6/openrouter/global/2026-12-12",
@@ -1267675,7 +1267675,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108577+00:00"
+    "last_verified": "2026-12-12T23:37:03.731278+00:00"
   },
   "x-ai/grok-4.6:batch/openrouter/global/2026-12-12": {
     "pricing_id": "x-ai/grok-4.6:batch/openrouter/global/2026-12-12",
@@ -1267691,7 +1267691,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108578+00:00"
+    "last_verified": "2026-12-12T23:37:03.731282+00:00"
   },
   "nvidia/nemotron-3.5-lightning/openrouter/global/2026-12-12": {
     "pricing_id": "nvidia/nemotron-3.5-lightning/openrouter/global/2026-12-12",
@@ -1267707,7 +1267707,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108579+00:00"
+    "last_verified": "2026-12-12T23:37:03.731283+00:00"
   },
   "nvidia/nemotron-3.5-lightning:free/openrouter/global/2026-12-12": {
     "pricing_id": "nvidia/nemotron-3.5-lightning:free/openrouter/global/2026-12-12",
@@ -1267723,7 +1267723,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108580+00:00"
+    "last_verified": "2026-12-12T23:37:03.731284+00:00"
   },
   "sakana/sakana-namazu/openrouter/global/2026-12-12": {
     "pricing_id": "sakana/sakana-namazu/openrouter/global/2026-12-12",
@@ -1267739,7 +1267739,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108582+00:00"
+    "last_verified": "2026-12-12T23:37:03.731286+00:00"
   },
   "upstage/solar-pro4/openrouter/global/2026-12-12": {
     "pricing_id": "upstage/solar-pro4/openrouter/global/2026-12-12",
@@ -1267755,7 +1267755,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108583+00:00"
+    "last_verified": "2026-12-12T23:37:03.731287+00:00"
   },
   "meta/muse-glimmer-30b/openrouter/global/2026-12-12": {
     "pricing_id": "meta/muse-glimmer-30b/openrouter/global/2026-12-12",
@@ -1267771,7 +1267771,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108584+00:00"
+    "last_verified": "2026-12-12T23:37:03.731288+00:00"
   },
   "meta/muse-glimmer-30b:batch/openrouter/global/2026-12-12": {
     "pricing_id": "meta/muse-glimmer-30b:batch/openrouter/global/2026-12-12",
@@ -1267787,7 +1267787,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108586+00:00"
+    "last_verified": "2026-12-12T23:37:03.731290+00:00"
   },
   "meta/muse-spark-1.2/openrouter/global/2026-12-12": {
     "pricing_id": "meta/muse-spark-1.2/openrouter/global/2026-12-12",
@@ -1267803,7 +1267803,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108587+00:00"
+    "last_verified": "2026-12-12T23:37:03.731291+00:00"
   },
   "~deepseek/deepseek-v4-flash-latest/openrouter/global/2026-12-12": {
     "pricing_id": "~deepseek/deepseek-v4-flash-latest/openrouter/global/2026-12-12",
@@ -1267819,7 +1267819,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108592+00:00"
+    "last_verified": "2026-12-12T23:37:03.731292+00:00"
   },
   "deepseek/deepseek-v4-flash-0731/openrouter/global/2026-12-12": {
     "pricing_id": "deepseek/deepseek-v4-flash-0731/openrouter/global/2026-12-12",
@@ -1267835,7 +1267835,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108594+00:00"
+    "last_verified": "2026-12-12T23:37:03.731294+00:00"
   },
   "deepseek/deepseek-v4-flash-0731:batch/openrouter/global/2026-12-12": {
     "pricing_id": "deepseek/deepseek-v4-flash-0731:batch/openrouter/global/2026-12-12",
@@ -1267851,7 +1267851,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108595+00:00"
+    "last_verified": "2026-12-12T23:37:03.731297+00:00"
   },
   "thinkingmachines/inkling-small/openrouter/global/2026-12-12": {
     "pricing_id": "thinkingmachines/inkling-small/openrouter/global/2026-12-12",
@@ -1267867,7 +1267867,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108596+00:00"
+    "last_verified": "2026-12-12T23:37:03.731300+00:00"
   },
   "thinkingmachines/inkling-small:batch/openrouter/global/2026-12-12": {
     "pricing_id": "thinkingmachines/inkling-small:batch/openrouter/global/2026-12-12",
@@ -1267883,7 +1267883,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108598+00:00"
+    "last_verified": "2026-12-12T23:37:03.731301+00:00"
   },
   "qwen/qwen3.7-flash/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.7-flash/openrouter/global/2026-12-12",
@@ -1267899,7 +1267899,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108599+00:00"
+    "last_verified": "2026-12-12T23:37:03.731303+00:00"
   },
   "anthropic/claude-opus-5/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-opus-5/openrouter/global/2026-12-12",
@@ -1267915,7 +1267915,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108600+00:00"
+    "last_verified": "2026-12-12T23:37:03.731304+00:00"
   },
   "anthropic/claude-opus-5:batch/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-opus-5:batch/openrouter/global/2026-12-12",
@@ -1267931,7 +1267931,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108601+00:00"
+    "last_verified": "2026-12-12T23:37:03.731305+00:00"
   },
   "inclusionai/ling-3.0-flash/openrouter/global/2026-12-12": {
     "pricing_id": "inclusionai/ling-3.0-flash/openrouter/global/2026-12-12",
@@ -1267947,7 +1267947,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108603+00:00"
+    "last_verified": "2026-12-12T23:37:03.731306+00:00"
   },
   "google/gemini-3.6-flash/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-3.6-flash/openrouter/global/2026-12-12",
@@ -1267963,7 +1267963,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108604+00:00"
+    "last_verified": "2026-12-12T23:37:03.731308+00:00"
   },
   "google/gemini-3.6-flash:batch/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-3.6-flash:batch/openrouter/global/2026-12-12",
@@ -1267979,7 +1267979,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108607+00:00"
+    "last_verified": "2026-12-12T23:37:03.731309+00:00"
   },
   "google/gemini-3.5-flash-lite/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-3.5-flash-lite/openrouter/global/2026-12-12",
@@ -1267995,7 +1267995,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108609+00:00"
+    "last_verified": "2026-12-12T23:37:03.731310+00:00"
   },
   "google/gemini-3.5-flash-lite:batch/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-3.5-flash-lite:batch/openrouter/global/2026-12-12",
@@ -1268011,7 +1268011,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108610+00:00"
+    "last_verified": "2026-12-12T23:37:03.731313+00:00"
   },
   "thinkingmachines/inkling/openrouter/global/2026-12-12": {
     "pricing_id": "thinkingmachines/inkling/openrouter/global/2026-12-12",
@@ -1268027,7 +1268027,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108611+00:00"
+    "last_verified": "2026-12-12T23:37:03.731315+00:00"
   },
   "moonshotai/kimi-k3/openrouter/global/2026-12-12": {
     "pricing_id": "moonshotai/kimi-k3/openrouter/global/2026-12-12",
@@ -1268036,14 +1268036,14 @@
     "market_name": "openrouter",
     "region": "global",
     "valid_from": "2026-12-12",
-    "input_price_per_1m": 0.192,
-    "output_price_per_1m": 15.9,
+    "input_price_per_1m": 1.5,
+    "output_price_per_1m": 7.5,
     "price_per_image": null,
     "source": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3",
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108613+00:00"
+    "last_verified": "2026-12-12T23:37:03.731316+00:00"
   },
   "moonshotai/kimi-k3:batch/openrouter/global/2026-12-12": {
     "pricing_id": "moonshotai/kimi-k3:batch/openrouter/global/2026-12-12",
@@ -1268059,7 +1268059,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108614+00:00"
+    "last_verified": "2026-12-12T23:37:03.731317+00:00"
   },
   "meta/muse-spark-1.1/openrouter/global/2026-12-12": {
     "pricing_id": "meta/muse-spark-1.1/openrouter/global/2026-12-12",
@@ -1268075,7 +1268075,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108615+00:00"
+    "last_verified": "2026-12-12T23:37:03.731319+00:00"
   },
   "openai/gpt-5.6-luna-pro/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.6-luna-pro/openrouter/global/2026-12-12",
@@ -1268091,7 +1268091,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108616+00:00"
+    "last_verified": "2026-12-12T23:37:03.731320+00:00"
   },
   "openai/gpt-5.6-luna-pro:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.6-luna-pro:batch/openrouter/global/2026-12-12",
@@ -1268107,7 +1268107,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108618+00:00"
+    "last_verified": "2026-12-12T23:37:03.731321+00:00"
   },
   "openai/gpt-5.6-luna/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.6-luna/openrouter/global/2026-12-12",
@@ -1268123,7 +1268123,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108619+00:00"
+    "last_verified": "2026-12-12T23:37:03.731323+00:00"
   },
   "openai/gpt-5.6-luna:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.6-luna:batch/openrouter/global/2026-12-12",
@@ -1268139,7 +1268139,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108622+00:00"
+    "last_verified": "2026-12-12T23:37:03.731324+00:00"
   },
   "openai/gpt-5.6-terra-pro/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.6-terra-pro/openrouter/global/2026-12-12",
@@ -1268155,7 +1268155,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108624+00:00"
+    "last_verified": "2026-12-12T23:37:03.731325+00:00"
   },
   "openai/gpt-5.6-terra-pro:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.6-terra-pro:batch/openrouter/global/2026-12-12",
@@ -1268171,7 +1268171,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108625+00:00"
+    "last_verified": "2026-12-12T23:37:03.731328+00:00"
   },
   "openai/gpt-5.6-terra/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.6-terra/openrouter/global/2026-12-12",
@@ -1268187,7 +1268187,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108626+00:00"
+    "last_verified": "2026-12-12T23:37:03.731330+00:00"
   },
   "openai/gpt-5.6-terra:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.6-terra:batch/openrouter/global/2026-12-12",
@@ -1268203,7 +1268203,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108628+00:00"
+    "last_verified": "2026-12-12T23:37:03.731331+00:00"
   },
   "openai/gpt-5.6-sol-pro/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.6-sol-pro/openrouter/global/2026-12-12",
@@ -1268219,7 +1268219,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108629+00:00"
+    "last_verified": "2026-12-12T23:37:03.731332+00:00"
   },
   "openai/gpt-5.6-sol-pro:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.6-sol-pro:batch/openrouter/global/2026-12-12",
@@ -1268235,7 +1268235,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108630+00:00"
+    "last_verified": "2026-12-12T23:37:03.731333+00:00"
   },
   "openai/gpt-5.6-sol/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.6-sol/openrouter/global/2026-12-12",
@@ -1268251,7 +1268251,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108632+00:00"
+    "last_verified": "2026-12-12T23:37:03.731335+00:00"
   },
   "openai/gpt-5.6-sol:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.6-sol:batch/openrouter/global/2026-12-12",
@@ -1268267,7 +1268267,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108633+00:00"
+    "last_verified": "2026-12-12T23:37:03.731336+00:00"
   },
   "x-ai/grok-4.5/openrouter/global/2026-12-12": {
     "pricing_id": "x-ai/grok-4.5/openrouter/global/2026-12-12",
@@ -1268283,7 +1268283,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108634+00:00"
+    "last_verified": "2026-12-12T23:37:03.731337+00:00"
   },
   "~x-ai/grok-latest/openrouter/global/2026-12-12": {
     "pricing_id": "~x-ai/grok-latest/openrouter/global/2026-12-12",
@@ -1268299,7 +1268299,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108637+00:00"
+    "last_verified": "2026-12-12T23:37:03.731339+00:00"
   },
   "aion-labs/aion-3.0-mini/openrouter/global/2026-12-12": {
     "pricing_id": "aion-labs/aion-3.0-mini/openrouter/global/2026-12-12",
@@ -1268315,7 +1268315,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108639+00:00"
+    "last_verified": "2026-12-12T23:37:03.731340+00:00"
   },
   "aion-labs/aion-3.0/openrouter/global/2026-12-12": {
     "pricing_id": "aion-labs/aion-3.0/openrouter/global/2026-12-12",
@@ -1268331,7 +1268331,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108640+00:00"
+    "last_verified": "2026-12-12T23:37:03.731344+00:00"
   },
   "anthropic/claude-sonnet-5/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-sonnet-5/openrouter/global/2026-12-12",
@@ -1268347,7 +1268347,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108641+00:00"
+    "last_verified": "2026-12-12T23:37:03.731346+00:00"
   },
   "anthropic/claude-sonnet-5:batch/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-sonnet-5:batch/openrouter/global/2026-12-12",
@@ -1268363,7 +1268363,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108643+00:00"
+    "last_verified": "2026-12-12T23:37:03.731347+00:00"
   },
   "google/gemini-3.1-flash-lite-image/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-3.1-flash-lite-image/openrouter/global/2026-12-12",
@@ -1268379,7 +1268379,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108644+00:00"
+    "last_verified": "2026-12-12T23:37:03.731349+00:00"
   },
   "google/gemini-3.1-flash-lite-image:batch/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-3.1-flash-lite-image:batch/openrouter/global/2026-12-12",
@@ -1268395,7 +1268395,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108645+00:00"
+    "last_verified": "2026-12-12T23:37:03.731350+00:00"
   },
   "sakana/fugu-ultra/openrouter/global/2026-12-12": {
     "pricing_id": "sakana/fugu-ultra/openrouter/global/2026-12-12",
@@ -1268411,7 +1268411,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108647+00:00"
+    "last_verified": "2026-12-12T23:37:03.731351+00:00"
   },
   "google/gemini-3.1-flash-image/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-3.1-flash-image/openrouter/global/2026-12-12",
@@ -1268427,7 +1268427,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108648+00:00"
+    "last_verified": "2026-12-12T23:37:03.731353+00:00"
   },
   "google/gemini-3-pro-image/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-3-pro-image/openrouter/global/2026-12-12",
@@ -1268443,7 +1268443,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108649+00:00"
+    "last_verified": "2026-12-12T23:37:03.731354+00:00"
   },
   "z-ai/glm-5.2/openrouter/global/2026-12-12": {
     "pricing_id": "z-ai/glm-5.2/openrouter/global/2026-12-12",
@@ -1268459,7 +1268459,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108653+00:00"
+    "last_verified": "2026-12-12T23:37:03.731355+00:00"
   },
   "moonshotai/kimi-k2.7-code/openrouter/global/2026-12-12": {
     "pricing_id": "moonshotai/kimi-k2.7-code/openrouter/global/2026-12-12",
@@ -1268475,7 +1268475,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108654+00:00"
+    "last_verified": "2026-12-12T23:37:03.731356+00:00"
   },
   "~anthropic/claude-fable-latest/openrouter/global/2026-12-12": {
     "pricing_id": "~anthropic/claude-fable-latest/openrouter/global/2026-12-12",
@@ -1268491,7 +1268491,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108655+00:00"
+    "last_verified": "2026-12-12T23:37:03.731359+00:00"
   },
   "anthropic/claude-fable-5/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-fable-5/openrouter/global/2026-12-12",
@@ -1268507,7 +1268507,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108657+00:00"
+    "last_verified": "2026-12-12T23:37:03.731361+00:00"
   },
   "anthropic/claude-fable-5:batch/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-fable-5:batch/openrouter/global/2026-12-12",
@@ -1268523,7 +1268523,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108658+00:00"
+    "last_verified": "2026-12-12T23:37:03.731362+00:00"
   },
   "nvidia/nemotron-3-ultra-550b-a55b/openrouter/global/2026-12-12": {
     "pricing_id": "nvidia/nemotron-3-ultra-550b-a55b/openrouter/global/2026-12-12",
@@ -1268539,7 +1268539,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108659+00:00"
+    "last_verified": "2026-12-12T23:37:03.731363+00:00"
   },
   "nvidia/nemotron-3-ultra-550b-a55b:free/openrouter/global/2026-12-12": {
     "pricing_id": "nvidia/nemotron-3-ultra-550b-a55b:free/openrouter/global/2026-12-12",
@@ -1268555,7 +1268555,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108660+00:00"
+    "last_verified": "2026-12-12T23:37:03.731365+00:00"
   },
   "qwen/qwen3.7-plus/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.7-plus/openrouter/global/2026-12-12",
@@ -1268571,7 +1268571,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108662+00:00"
+    "last_verified": "2026-12-12T23:37:03.731366+00:00"
   },
   "qwen/qwen3.7-plus:batch/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.7-plus:batch/openrouter/global/2026-12-12",
@@ -1268587,7 +1268587,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108663+00:00"
+    "last_verified": "2026-12-12T23:37:03.731367+00:00"
   },
   "minimax/minimax-m3/openrouter/global/2026-12-12": {
     "pricing_id": "minimax/minimax-m3/openrouter/global/2026-12-12",
@@ -1268603,7 +1268603,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108664+00:00"
+    "last_verified": "2026-12-12T23:37:03.731368+00:00"
   },
   "minimax/minimax-m3:batch/openrouter/global/2026-12-12": {
     "pricing_id": "minimax/minimax-m3:batch/openrouter/global/2026-12-12",
@@ -1268619,7 +1268619,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108666+00:00"
+    "last_verified": "2026-12-12T23:37:03.731370+00:00"
   },
   "stepfun/step-3.7-flash/openrouter/global/2026-12-12": {
     "pricing_id": "stepfun/step-3.7-flash/openrouter/global/2026-12-12",
@@ -1268635,7 +1268635,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108669+00:00"
+    "last_verified": "2026-12-12T23:37:03.731371+00:00"
   },
   "anthropic/claude-opus-4.8/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-opus-4.8/openrouter/global/2026-12-12",
@@ -1268651,7 +1268651,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108670+00:00"
+    "last_verified": "2026-12-12T23:37:03.731374+00:00"
   },
   "anthropic/claude-opus-4.8:batch/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-opus-4.8:batch/openrouter/global/2026-12-12",
@@ -1268667,7 +1268667,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108672+00:00"
+    "last_verified": "2026-12-12T23:37:03.731376+00:00"
   },
   "qwen/qwen3.7-max/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.7-max/openrouter/global/2026-12-12",
@@ -1268683,7 +1268683,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108673+00:00"
+    "last_verified": "2026-12-12T23:37:03.731379+00:00"
   },
   "google/gemini-3.5-flash/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-3.5-flash/openrouter/global/2026-12-12",
@@ -1268699,7 +1268699,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108674+00:00"
+    "last_verified": "2026-12-12T23:37:03.731380+00:00"
   },
   "google/gemini-3.5-flash:batch/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-3.5-flash:batch/openrouter/global/2026-12-12",
@@ -1268715,7 +1268715,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108675+00:00"
+    "last_verified": "2026-12-12T23:37:03.731381+00:00"
   },
   "perceptron/perceptron-mk1/openrouter/global/2026-12-12": {
     "pricing_id": "perceptron/perceptron-mk1/openrouter/global/2026-12-12",
@@ -1268731,7 +1268731,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108677+00:00"
+    "last_verified": "2026-12-12T23:37:03.731383+00:00"
   },
   "google/gemini-3.1-flash-lite/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-3.1-flash-lite/openrouter/global/2026-12-12",
@@ -1268747,7 +1268747,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108678+00:00"
+    "last_verified": "2026-12-12T23:37:03.731384+00:00"
   },
   "google/gemini-3.1-flash-lite:batch/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-3.1-flash-lite:batch/openrouter/global/2026-12-12",
@@ -1268763,7 +1268763,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108679+00:00"
+    "last_verified": "2026-12-12T23:37:03.731385+00:00"
   },
   "openai/gpt-chat-latest/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-chat-latest/openrouter/global/2026-12-12",
@@ -1268779,7 +1268779,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108681+00:00"
+    "last_verified": "2026-12-12T23:37:03.731387+00:00"
   },
   "x-ai/grok-4.3/openrouter/global/2026-12-12": {
     "pricing_id": "x-ai/grok-4.3/openrouter/global/2026-12-12",
@@ -1268795,7 +1268795,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108682+00:00"
+    "last_verified": "2026-12-12T23:37:03.731388+00:00"
   },
   "x-ai/grok-4.3:batch/openrouter/global/2026-12-12": {
     "pricing_id": "x-ai/grok-4.3:batch/openrouter/global/2026-12-12",
@@ -1268811,7 +1268811,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108683+00:00"
+    "last_verified": "2026-12-12T23:37:03.731391+00:00"
   },
   "mistralai/mistral-medium-3-5/openrouter/global/2026-12-12": {
     "pricing_id": "mistralai/mistral-medium-3-5/openrouter/global/2026-12-12",
@@ -1268827,7 +1268827,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108685+00:00"
+    "last_verified": "2026-12-12T23:37:03.731392+00:00"
   },
   "mistralai/mistral-medium-3-5:batch/openrouter/global/2026-12-12": {
     "pricing_id": "mistralai/mistral-medium-3-5:batch/openrouter/global/2026-12-12",
@@ -1268843,7 +1268843,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108686+00:00"
+    "last_verified": "2026-12-12T23:37:03.731394+00:00"
   },
   "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free/openrouter/global/2026-12-12": {
     "pricing_id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free/openrouter/global/2026-12-12",
@@ -1268859,7 +1268859,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108687+00:00"
+    "last_verified": "2026-12-12T23:37:03.731395+00:00"
   },
   "~anthropic/claude-haiku-latest/openrouter/global/2026-12-12": {
     "pricing_id": "~anthropic/claude-haiku-latest/openrouter/global/2026-12-12",
@@ -1268875,7 +1268875,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108689+00:00"
+    "last_verified": "2026-12-12T23:37:03.731396+00:00"
   },
   "~openai/gpt-mini-latest/openrouter/global/2026-12-12": {
     "pricing_id": "~openai/gpt-mini-latest/openrouter/global/2026-12-12",
@@ -1268891,7 +1268891,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108690+00:00"
+    "last_verified": "2026-12-12T23:37:03.731398+00:00"
   },
   "~google/gemini-pro-latest/openrouter/global/2026-12-12": {
     "pricing_id": "~google/gemini-pro-latest/openrouter/global/2026-12-12",
@@ -1268907,7 +1268907,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108691+00:00"
+    "last_verified": "2026-12-12T23:37:03.731399+00:00"
   },
   "~moonshotai/kimi-latest/openrouter/global/2026-12-12": {
     "pricing_id": "~moonshotai/kimi-latest/openrouter/global/2026-12-12",
@@ -1268923,7 +1268923,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108693+00:00"
+    "last_verified": "2026-12-12T23:37:03.731400+00:00"
   },
   "~google/gemini-flash-latest/openrouter/global/2026-12-12": {
     "pricing_id": "~google/gemini-flash-latest/openrouter/global/2026-12-12",
@@ -1268939,7 +1268939,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108694+00:00"
+    "last_verified": "2026-12-12T23:37:03.731402+00:00"
   },
   "~anthropic/claude-sonnet-latest/openrouter/global/2026-12-12": {
     "pricing_id": "~anthropic/claude-sonnet-latest/openrouter/global/2026-12-12",
@@ -1268955,7 +1268955,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108695+00:00"
+    "last_verified": "2026-12-12T23:37:03.731403+00:00"
   },
   "qwen/qwen3.5-plus-20260420/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.5-plus-20260420/openrouter/global/2026-12-12",
@@ -1268971,7 +1268971,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108697+00:00"
+    "last_verified": "2026-12-12T23:37:03.731404+00:00"
   },
   "qwen/qwen3.6-flash/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.6-flash/openrouter/global/2026-12-12",
@@ -1268987,7 +1268987,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108698+00:00"
+    "last_verified": "2026-12-12T23:37:03.731405+00:00"
   },
   "qwen/qwen3.6-35b-a3b/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.6-35b-a3b/openrouter/global/2026-12-12",
@@ -1268996,14 +1268996,14 @@
     "market_name": "openrouter",
     "region": "global",
     "valid_from": "2026-12-12",
-    "input_price_per_1m": 0.11,
-    "output_price_per_1m": 0.824,
+    "input_price_per_1m": 0.12,
+    "output_price_per_1m": 0.8999999999999999,
     "price_per_image": null,
     "source": "https://openrouter.ai/api/v1/models/qwen/qwen3.6-35b-a3b",
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108699+00:00"
+    "last_verified": "2026-12-12T23:37:03.731407+00:00"
   },
   "qwen/qwen3.6-27b/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.6-27b/openrouter/global/2026-12-12",
@@ -1269019,7 +1269019,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108701+00:00"
+    "last_verified": "2026-12-12T23:37:03.731408+00:00"
   },
   "qwen/qwen3.6-27b:tee/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.6-27b:tee/openrouter/global/2026-12-12",
@@ -1269035,7 +1269035,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108702+00:00"
+    "last_verified": "2026-12-12T23:37:03.731410+00:00"
   },
   "openai/gpt-5.5-pro/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.5-pro/openrouter/global/2026-12-12",
@@ -1269051,7 +1269051,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108703+00:00"
+    "last_verified": "2026-12-12T23:37:03.731411+00:00"
   },
   "openai/gpt-5.5-pro:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.5-pro:batch/openrouter/global/2026-12-12",
@@ -1269067,7 +1269067,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108704+00:00"
+    "last_verified": "2026-12-12T23:37:03.731412+00:00"
   },
   "openai/gpt-5.5/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.5/openrouter/global/2026-12-12",
@@ -1269083,7 +1269083,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108706+00:00"
+    "last_verified": "2026-12-12T23:37:03.731413+00:00"
   },
   "openai/gpt-5.5:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.5:batch/openrouter/global/2026-12-12",
@@ -1269099,7 +1269099,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108707+00:00"
+    "last_verified": "2026-12-12T23:37:03.731415+00:00"
   },
   "deepseek/deepseek-v4-pro/openrouter/global/2026-12-12": {
     "pricing_id": "deepseek/deepseek-v4-pro/openrouter/global/2026-12-12",
@@ -1269108,14 +1269108,14 @@
     "market_name": "openrouter",
     "region": "global",
     "valid_from": "2026-12-12",
-    "input_price_per_1m": 0.42095000000000005,
-    "output_price_per_1m": 1.558,
+    "input_price_per_1m": 0.8899999999999999,
+    "output_price_per_1m": 1.5069,
     "price_per_image": null,
     "source": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4-pro",
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108708+00:00"
+    "last_verified": "2026-12-12T23:37:03.731416+00:00"
   },
   "deepseek/deepseek-v4-flash/openrouter/global/2026-12-12": {
     "pricing_id": "deepseek/deepseek-v4-flash/openrouter/global/2026-12-12",
@@ -1269131,7 +1269131,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108710+00:00"
+    "last_verified": "2026-12-12T23:37:03.731417+00:00"
   },
   "openai/gpt-5.4-image-2/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.4-image-2/openrouter/global/2026-12-12",
@@ -1269147,7 +1269147,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108711+00:00"
+    "last_verified": "2026-12-12T23:37:03.731419+00:00"
   },
   "~anthropic/claude-opus-latest/openrouter/global/2026-12-12": {
     "pricing_id": "~anthropic/claude-opus-latest/openrouter/global/2026-12-12",
@@ -1269163,7 +1269163,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108712+00:00"
+    "last_verified": "2026-12-12T23:37:03.731420+00:00"
   },
   "moonshotai/kimi-k2.6/openrouter/global/2026-12-12": {
     "pricing_id": "moonshotai/kimi-k2.6/openrouter/global/2026-12-12",
@@ -1269179,7 +1269179,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108714+00:00"
+    "last_verified": "2026-12-12T23:37:03.731421+00:00"
   },
   "anthropic/claude-opus-4.7/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-opus-4.7/openrouter/global/2026-12-12",
@@ -1269195,7 +1269195,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108715+00:00"
+    "last_verified": "2026-12-12T23:37:03.731423+00:00"
   },
   "anthropic/claude-opus-4.7:batch/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-opus-4.7:batch/openrouter/global/2026-12-12",
@@ -1269211,7 +1269211,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108716+00:00"
+    "last_verified": "2026-12-12T23:37:03.731424+00:00"
   },
   "z-ai/glm-5.1/openrouter/global/2026-12-12": {
     "pricing_id": "z-ai/glm-5.1/openrouter/global/2026-12-12",
@@ -1269227,7 +1269227,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108717+00:00"
+    "last_verified": "2026-12-12T23:37:03.731425+00:00"
   },
   "z-ai/glm-5.1:tee/openrouter/global/2026-12-12": {
     "pricing_id": "z-ai/glm-5.1:tee/openrouter/global/2026-12-12",
@@ -1269243,7 +1269243,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108719+00:00"
+    "last_verified": "2026-12-12T23:37:03.731426+00:00"
   },
   "google/gemma-4-26b-a4b-it/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemma-4-26b-a4b-it/openrouter/global/2026-12-12",
@@ -1269259,7 +1269259,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108722+00:00"
+    "last_verified": "2026-12-12T23:37:03.731428+00:00"
   },
   "google/gemma-4-26b-a4b-it:free/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemma-4-26b-a4b-it:free/openrouter/global/2026-12-12",
@@ -1269275,7 +1269275,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108723+00:00"
+    "last_verified": "2026-12-12T23:37:03.731429+00:00"
   },
   "google/gemma-4-26b-a4b-it:tee/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemma-4-26b-a4b-it:tee/openrouter/global/2026-12-12",
@@ -1269291,7 +1269291,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108725+00:00"
+    "last_verified": "2026-12-12T23:37:03.731430+00:00"
   },
   "google/gemma-4-31b-it/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemma-4-31b-it/openrouter/global/2026-12-12",
@@ -1269307,7 +1269307,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108726+00:00"
+    "last_verified": "2026-12-12T23:37:03.731432+00:00"
   },
   "google/gemma-4-31b-it:free/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemma-4-31b-it:free/openrouter/global/2026-12-12",
@@ -1269323,7 +1269323,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108727+00:00"
+    "last_verified": "2026-12-12T23:37:03.731433+00:00"
   },
   "google/gemma-4-31b-it:tee/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemma-4-31b-it:tee/openrouter/global/2026-12-12",
@@ -1269339,7 +1269339,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108729+00:00"
+    "last_verified": "2026-12-12T23:37:03.731434+00:00"
   },
   "qwen/qwen3.6-plus/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.6-plus/openrouter/global/2026-12-12",
@@ -1269355,7 +1269355,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108730+00:00"
+    "last_verified": "2026-12-12T23:37:03.731436+00:00"
   },
   "z-ai/glm-5v-turbo/openrouter/global/2026-12-12": {
     "pricing_id": "z-ai/glm-5v-turbo/openrouter/global/2026-12-12",
@@ -1269371,7 +1269371,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108731+00:00"
+    "last_verified": "2026-12-12T23:37:03.731437+00:00"
   },
   "x-ai/grok-4.20-multi-agent/openrouter/global/2026-12-12": {
     "pricing_id": "x-ai/grok-4.20-multi-agent/openrouter/global/2026-12-12",
@@ -1269387,7 +1269387,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108732+00:00"
+    "last_verified": "2026-12-12T23:37:03.731438+00:00"
   },
   "x-ai/grok-4.20/openrouter/global/2026-12-12": {
     "pricing_id": "x-ai/grok-4.20/openrouter/global/2026-12-12",
@@ -1269403,7 +1269403,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108734+00:00"
+    "last_verified": "2026-12-12T23:37:03.731439+00:00"
   },
   "google/lyria-3-pro-preview/openrouter/global/2026-12-12": {
     "pricing_id": "google/lyria-3-pro-preview/openrouter/global/2026-12-12",
@@ -1269419,7 +1269419,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108737+00:00"
+    "last_verified": "2026-12-12T23:37:03.731441+00:00"
   },
   "google/lyria-3-clip-preview/openrouter/global/2026-12-12": {
     "pricing_id": "google/lyria-3-clip-preview/openrouter/global/2026-12-12",
@@ -1269435,7 +1269435,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108738+00:00"
+    "last_verified": "2026-12-12T23:37:03.731442+00:00"
   },
   "rekaai/reka-edge/openrouter/global/2026-12-12": {
     "pricing_id": "rekaai/reka-edge/openrouter/global/2026-12-12",
@@ -1269451,7 +1269451,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108742+00:00"
+    "last_verified": "2026-12-12T23:37:03.731443+00:00"
   },
   "minimax/minimax-m2.7/openrouter/global/2026-12-12": {
     "pricing_id": "minimax/minimax-m2.7/openrouter/global/2026-12-12",
@@ -1269467,7 +1269467,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108743+00:00"
+    "last_verified": "2026-12-12T23:37:03.731445+00:00"
   },
   "openai/gpt-5.4-nano/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.4-nano/openrouter/global/2026-12-12",
@@ -1269483,7 +1269483,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108744+00:00"
+    "last_verified": "2026-12-12T23:37:03.731446+00:00"
   },
   "openai/gpt-5.4-nano:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.4-nano:batch/openrouter/global/2026-12-12",
@@ -1269499,7 +1269499,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108745+00:00"
+    "last_verified": "2026-12-12T23:37:03.731449+00:00"
   },
   "openai/gpt-5.4-mini/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.4-mini/openrouter/global/2026-12-12",
@@ -1269515,7 +1269515,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108747+00:00"
+    "last_verified": "2026-12-12T23:37:03.731451+00:00"
   },
   "openai/gpt-5.4-mini:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.4-mini:batch/openrouter/global/2026-12-12",
@@ -1269531,7 +1269531,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108748+00:00"
+    "last_verified": "2026-12-12T23:37:03.731452+00:00"
   },
   "mistralai/mistral-small-2603/openrouter/global/2026-12-12": {
     "pricing_id": "mistralai/mistral-small-2603/openrouter/global/2026-12-12",
@@ -1269547,7 +1269547,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108749+00:00"
+    "last_verified": "2026-12-12T23:37:03.731453+00:00"
   },
   "mistralai/mistral-small-2603:batch/openrouter/global/2026-12-12": {
     "pricing_id": "mistralai/mistral-small-2603:batch/openrouter/global/2026-12-12",
@@ -1269563,7 +1269563,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108751+00:00"
+    "last_verified": "2026-12-12T23:37:03.731454+00:00"
   },
   "z-ai/glm-5-turbo/openrouter/global/2026-12-12": {
     "pricing_id": "z-ai/glm-5-turbo/openrouter/global/2026-12-12",
@@ -1269579,7 +1269579,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108754+00:00"
+    "last_verified": "2026-12-12T23:37:03.731456+00:00"
   },
   "nvidia/nemotron-3-super-120b-a12b/openrouter/global/2026-12-12": {
     "pricing_id": "nvidia/nemotron-3-super-120b-a12b/openrouter/global/2026-12-12",
@@ -1269595,7 +1269595,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108755+00:00"
+    "last_verified": "2026-12-12T23:37:03.731457+00:00"
   },
   "bytedance-seed/seed-2.0-lite/openrouter/global/2026-12-12": {
     "pricing_id": "bytedance-seed/seed-2.0-lite/openrouter/global/2026-12-12",
@@ -1269611,7 +1269611,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108756+00:00"
+    "last_verified": "2026-12-12T23:37:03.731460+00:00"
   },
   "qwen/qwen3.5-9b/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.5-9b/openrouter/global/2026-12-12",
@@ -1269627,7 +1269627,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108758+00:00"
+    "last_verified": "2026-12-12T23:37:03.731462+00:00"
   },
   "openai/gpt-5.4-pro/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.4-pro/openrouter/global/2026-12-12",
@@ -1269643,7 +1269643,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108759+00:00"
+    "last_verified": "2026-12-12T23:37:03.731463+00:00"
   },
   "openai/gpt-5.4-pro:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.4-pro:batch/openrouter/global/2026-12-12",
@@ -1269659,7 +1269659,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108760+00:00"
+    "last_verified": "2026-12-12T23:37:03.731464+00:00"
   },
   "openai/gpt-5.4/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.4/openrouter/global/2026-12-12",
@@ -1269675,7 +1269675,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108762+00:00"
+    "last_verified": "2026-12-12T23:37:03.731466+00:00"
   },
   "openai/gpt-5.4:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.4:batch/openrouter/global/2026-12-12",
@@ -1269691,7 +1269691,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108763+00:00"
+    "last_verified": "2026-12-12T23:37:03.731467+00:00"
   },
   "google/gemini-3.1-flash-lite-preview/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-3.1-flash-lite-preview/openrouter/global/2026-12-12",
@@ -1269707,7 +1269707,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108764+00:00"
+    "last_verified": "2026-12-12T23:37:03.731468+00:00"
   },
   "bytedance-seed/seed-2.0-mini/openrouter/global/2026-12-12": {
     "pricing_id": "bytedance-seed/seed-2.0-mini/openrouter/global/2026-12-12",
@@ -1269723,7 +1269723,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108766+00:00"
+    "last_verified": "2026-12-12T23:37:03.731469+00:00"
   },
   "google/gemini-3.1-flash-image-preview/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-3.1-flash-image-preview/openrouter/global/2026-12-12",
@@ -1269739,7 +1269739,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108769+00:00"
+    "last_verified": "2026-12-12T23:37:03.731471+00:00"
   },
   "qwen/qwen3.5-35b-a3b/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.5-35b-a3b/openrouter/global/2026-12-12",
@@ -1269755,7 +1269755,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108770+00:00"
+    "last_verified": "2026-12-12T23:37:03.731472+00:00"
   },
   "qwen/qwen3.5-27b/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.5-27b/openrouter/global/2026-12-12",
@@ -1269771,7 +1269771,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108772+00:00"
+    "last_verified": "2026-12-12T23:37:03.731475+00:00"
   },
   "qwen/qwen3.5-27b:tee/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.5-27b:tee/openrouter/global/2026-12-12",
@@ -1269787,7 +1269787,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108773+00:00"
+    "last_verified": "2026-12-12T23:37:03.731477+00:00"
   },
   "qwen/qwen3.5-122b-a10b/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.5-122b-a10b/openrouter/global/2026-12-12",
@@ -1269803,7 +1269803,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108774+00:00"
+    "last_verified": "2026-12-12T23:37:03.731478+00:00"
   },
   "qwen/qwen3.5-flash-02-23/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.5-flash-02-23/openrouter/global/2026-12-12",
@@ -1269819,7 +1269819,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108775+00:00"
+    "last_verified": "2026-12-12T23:37:03.731479+00:00"
   },
   "google/gemini-3.1-pro-preview-customtools/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-3.1-pro-preview-customtools/openrouter/global/2026-12-12",
@@ -1269835,7 +1269835,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108777+00:00"
+    "last_verified": "2026-12-12T23:37:03.731481+00:00"
   },
   "openai/gpt-5.3-codex/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.3-codex/openrouter/global/2026-12-12",
@@ -1269851,7 +1269851,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108778+00:00"
+    "last_verified": "2026-12-12T23:37:03.731482+00:00"
   },
   "aion-labs/aion-2.0/openrouter/global/2026-12-12": {
     "pricing_id": "aion-labs/aion-2.0/openrouter/global/2026-12-12",
@@ -1269867,7 +1269867,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108779+00:00"
+    "last_verified": "2026-12-12T23:37:03.731483+00:00"
   },
   "google/gemini-3.1-pro-preview/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-3.1-pro-preview/openrouter/global/2026-12-12",
@@ -1269883,7 +1269883,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108781+00:00"
+    "last_verified": "2026-12-12T23:37:03.731485+00:00"
   },
   "google/gemini-3.1-pro-preview:batch/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-3.1-pro-preview:batch/openrouter/global/2026-12-12",
@@ -1269899,7 +1269899,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108782+00:00"
+    "last_verified": "2026-12-12T23:37:03.731486+00:00"
   },
   "anthropic/claude-sonnet-4.6/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-sonnet-4.6/openrouter/global/2026-12-12",
@@ -1269915,7 +1269915,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108783+00:00"
+    "last_verified": "2026-12-12T23:37:03.731487+00:00"
   },
   "anthropic/claude-sonnet-4.6:batch/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-sonnet-4.6:batch/openrouter/global/2026-12-12",
@@ -1269931,7 +1269931,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108785+00:00"
+    "last_verified": "2026-12-12T23:37:03.731490+00:00"
   },
   "qwen/qwen3.5-plus-02-15/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.5-plus-02-15/openrouter/global/2026-12-12",
@@ -1269947,7 +1269947,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108786+00:00"
+    "last_verified": "2026-12-12T23:37:03.731492+00:00"
   },
   "qwen/qwen3.5-397b-a17b/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3.5-397b-a17b/openrouter/global/2026-12-12",
@@ -1269963,7 +1269963,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108787+00:00"
+    "last_verified": "2026-12-12T23:37:03.731493+00:00"
   },
   "minimax/minimax-m2.5/openrouter/global/2026-12-12": {
     "pricing_id": "minimax/minimax-m2.5/openrouter/global/2026-12-12",
@@ -1269979,7 +1269979,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108788+00:00"
+    "last_verified": "2026-12-12T23:37:03.731495+00:00"
   },
   "z-ai/glm-5/openrouter/global/2026-12-12": {
     "pricing_id": "z-ai/glm-5/openrouter/global/2026-12-12",
@@ -1269995,7 +1269995,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108790+00:00"
+    "last_verified": "2026-12-12T23:37:03.731496+00:00"
   },
   "anthropic/claude-opus-4.6/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-opus-4.6/openrouter/global/2026-12-12",
@@ -1270011,7 +1270011,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108791+00:00"
+    "last_verified": "2026-12-12T23:37:03.731497+00:00"
   },
   "anthropic/claude-opus-4.6:batch/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-opus-4.6:batch/openrouter/global/2026-12-12",
@@ -1270027,7 +1270027,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108792+00:00"
+    "last_verified": "2026-12-12T23:37:03.731498+00:00"
   },
   "qwen/qwen3-coder-next/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3-coder-next/openrouter/global/2026-12-12",
@@ -1270043,7 +1270043,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108794+00:00"
+    "last_verified": "2026-12-12T23:37:03.731500+00:00"
   },
   "moonshotai/kimi-k2.5/openrouter/global/2026-12-12": {
     "pricing_id": "moonshotai/kimi-k2.5/openrouter/global/2026-12-12",
@@ -1270059,7 +1270059,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108795+00:00"
+    "last_verified": "2026-12-12T23:37:03.731501+00:00"
   },
   "writer/palmyra-x5/openrouter/global/2026-12-12": {
     "pricing_id": "writer/palmyra-x5/openrouter/global/2026-12-12",
@@ -1270075,7 +1270075,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108796+00:00"
+    "last_verified": "2026-12-12T23:37:03.731502+00:00"
   },
   "openai/gpt-audio/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-audio/openrouter/global/2026-12-12",
@@ -1270091,7 +1270091,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108797+00:00"
+    "last_verified": "2026-12-12T23:37:03.731505+00:00"
   },
   "openai/gpt-audio-mini/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-audio-mini/openrouter/global/2026-12-12",
@@ -1270107,7 +1270107,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108799+00:00"
+    "last_verified": "2026-12-12T23:37:03.731507+00:00"
   },
   "z-ai/glm-4.7-flash/openrouter/global/2026-12-12": {
     "pricing_id": "z-ai/glm-4.7-flash/openrouter/global/2026-12-12",
@@ -1270123,7 +1270123,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108800+00:00"
+    "last_verified": "2026-12-12T23:37:03.731508+00:00"
   },
   "openai/gpt-5.2-codex/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.2-codex/openrouter/global/2026-12-12",
@@ -1270139,7 +1270139,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108801+00:00"
+    "last_verified": "2026-12-12T23:37:03.731509+00:00"
   },
   "z-ai/glm-4.7/openrouter/global/2026-12-12": {
     "pricing_id": "z-ai/glm-4.7/openrouter/global/2026-12-12",
@@ -1270155,7 +1270155,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108803+00:00"
+    "last_verified": "2026-12-12T23:37:03.731510+00:00"
   },
   "google/gemini-3-flash-preview/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-3-flash-preview/openrouter/global/2026-12-12",
@@ -1270171,7 +1270171,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108804+00:00"
+    "last_verified": "2026-12-12T23:37:03.731512+00:00"
   },
   "google/gemini-3-flash-preview:batch/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-3-flash-preview:batch/openrouter/global/2026-12-12",
@@ -1270187,7 +1270187,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108805+00:00"
+    "last_verified": "2026-12-12T23:37:03.731513+00:00"
   },
   "nvidia/nemotron-3-nano-30b-a3b/openrouter/global/2026-12-12": {
     "pricing_id": "nvidia/nemotron-3-nano-30b-a3b/openrouter/global/2026-12-12",
@@ -1270203,7 +1270203,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108807+00:00"
+    "last_verified": "2026-12-12T23:37:03.731514+00:00"
   },
   "openai/gpt-5.2-chat/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.2-chat/openrouter/global/2026-12-12",
@@ -1270219,7 +1270219,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108808+00:00"
+    "last_verified": "2026-12-12T23:37:03.731515+00:00"
   },
   "openai/gpt-5.2-pro/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.2-pro/openrouter/global/2026-12-12",
@@ -1270235,7 +1270235,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108809+00:00"
+    "last_verified": "2026-12-12T23:37:03.731517+00:00"
   },
   "openai/gpt-5.2-pro:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.2-pro:batch/openrouter/global/2026-12-12",
@@ -1270251,7 +1270251,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108811+00:00"
+    "last_verified": "2026-12-12T23:37:03.731518+00:00"
   },
   "openai/gpt-5.2/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.2/openrouter/global/2026-12-12",
@@ -1270267,7 +1270267,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108812+00:00"
+    "last_verified": "2026-12-12T23:37:03.731520+00:00"
   },
   "openai/gpt-5.2:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.2:batch/openrouter/global/2026-12-12",
@@ -1270283,7 +1270283,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108815+00:00"
+    "last_verified": "2026-12-12T23:37:03.731521+00:00"
   },
   "relace/relace-search/openrouter/global/2026-12-12": {
     "pricing_id": "relace/relace-search/openrouter/global/2026-12-12",
@@ -1270299,7 +1270299,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108817+00:00"
+    "last_verified": "2026-12-12T23:37:03.731522+00:00"
   },
   "z-ai/glm-4.6v/openrouter/global/2026-12-12": {
     "pricing_id": "z-ai/glm-4.6v/openrouter/global/2026-12-12",
@@ -1270315,7 +1270315,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108818+00:00"
+    "last_verified": "2026-12-12T23:37:03.731523+00:00"
   },
   "openai/gpt-5.1-codex-max/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.1-codex-max/openrouter/global/2026-12-12",
@@ -1270331,7 +1270331,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108820+00:00"
+    "last_verified": "2026-12-12T23:37:03.731527+00:00"
   },
   "amazon/nova-2-lite-v1/openrouter/global/2026-12-12": {
     "pricing_id": "amazon/nova-2-lite-v1/openrouter/global/2026-12-12",
@@ -1270347,7 +1270347,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108821+00:00"
+    "last_verified": "2026-12-12T23:37:03.731528+00:00"
   },
   "mistralai/ministral-14b-2512/openrouter/global/2026-12-12": {
     "pricing_id": "mistralai/ministral-14b-2512/openrouter/global/2026-12-12",
@@ -1270363,7 +1270363,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108822+00:00"
+    "last_verified": "2026-12-12T23:37:03.731530+00:00"
   },
   "mistralai/ministral-8b-2512/openrouter/global/2026-12-12": {
     "pricing_id": "mistralai/ministral-8b-2512/openrouter/global/2026-12-12",
@@ -1270379,7 +1270379,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108824+00:00"
+    "last_verified": "2026-12-12T23:37:03.731531+00:00"
   },
   "mistralai/ministral-8b-2512:batch/openrouter/global/2026-12-12": {
     "pricing_id": "mistralai/ministral-8b-2512:batch/openrouter/global/2026-12-12",
@@ -1270395,7 +1270395,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108825+00:00"
+    "last_verified": "2026-12-12T23:37:03.731532+00:00"
   },
   "mistralai/ministral-3b-2512/openrouter/global/2026-12-12": {
     "pricing_id": "mistralai/ministral-3b-2512/openrouter/global/2026-12-12",
@@ -1270411,7 +1270411,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108826+00:00"
+    "last_verified": "2026-12-12T23:37:03.731533+00:00"
   },
   "mistralai/mistral-large-2512/openrouter/global/2026-12-12": {
     "pricing_id": "mistralai/mistral-large-2512/openrouter/global/2026-12-12",
@@ -1270427,7 +1270427,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108827+00:00"
+    "last_verified": "2026-12-12T23:37:03.731535+00:00"
   },
   "mistralai/mistral-large-2512:batch/openrouter/global/2026-12-12": {
     "pricing_id": "mistralai/mistral-large-2512:batch/openrouter/global/2026-12-12",
@@ -1270443,7 +1270443,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108829+00:00"
+    "last_verified": "2026-12-12T23:37:03.731536+00:00"
   },
   "deepseek/deepseek-v3.2/openrouter/global/2026-12-12": {
     "pricing_id": "deepseek/deepseek-v3.2/openrouter/global/2026-12-12",
@@ -1270459,7 +1270459,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108830+00:00"
+    "last_verified": "2026-12-12T23:37:03.731537+00:00"
   },
   "anthropic/claude-opus-4.5/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-opus-4.5/openrouter/global/2026-12-12",
@@ -1270475,7 +1270475,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108831+00:00"
+    "last_verified": "2026-12-12T23:37:03.731539+00:00"
   },
   "anthropic/claude-opus-4.5:batch/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-opus-4.5:batch/openrouter/global/2026-12-12",
@@ -1270491,7 +1270491,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108833+00:00"
+    "last_verified": "2026-12-12T23:37:03.731540+00:00"
   },
   "google/gemini-3-pro-image-preview/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-3-pro-image-preview/openrouter/global/2026-12-12",
@@ -1270507,7 +1270507,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108834+00:00"
+    "last_verified": "2026-12-12T23:37:03.731541+00:00"
   },
   "openai/gpt-5.1/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.1/openrouter/global/2026-12-12",
@@ -1270523,7 +1270523,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108835+00:00"
+    "last_verified": "2026-12-12T23:37:03.731543+00:00"
   },
   "openai/gpt-5.1:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.1:batch/openrouter/global/2026-12-12",
@@ -1270539,7 +1270539,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108847+00:00"
+    "last_verified": "2026-12-12T23:37:03.731544+00:00"
   },
   "openai/gpt-5.1-codex/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.1-codex/openrouter/global/2026-12-12",
@@ -1270555,7 +1270555,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108849+00:00"
+    "last_verified": "2026-12-12T23:37:03.731545+00:00"
   },
   "openai/gpt-5.1-codex-mini/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.1-codex-mini/openrouter/global/2026-12-12",
@@ -1270571,7 +1270571,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108850+00:00"
+    "last_verified": "2026-12-12T23:37:03.731547+00:00"
   },
   "perplexity/sonar-pro-search/openrouter/global/2026-12-12": {
     "pricing_id": "perplexity/sonar-pro-search/openrouter/global/2026-12-12",
@@ -1270587,7 +1270587,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108851+00:00"
+    "last_verified": "2026-12-12T23:37:03.731548+00:00"
   },
   "mistralai/voxtral-small-24b-2507/openrouter/global/2026-12-12": {
     "pricing_id": "mistralai/voxtral-small-24b-2507/openrouter/global/2026-12-12",
@@ -1270603,7 +1270603,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108853+00:00"
+    "last_verified": "2026-12-12T23:37:03.731549+00:00"
   },
   "openai/gpt-oss-safeguard-20b/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-oss-safeguard-20b/openrouter/global/2026-12-12",
@@ -1270619,7 +1270619,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108854+00:00"
+    "last_verified": "2026-12-12T23:37:03.731551+00:00"
   },
   "anthropic/claude-haiku-4.5/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-haiku-4.5/openrouter/global/2026-12-12",
@@ -1270635,7 +1270635,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108855+00:00"
+    "last_verified": "2026-12-12T23:37:03.731552+00:00"
   },
   "anthropic/claude-haiku-4.5:batch/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-haiku-4.5:batch/openrouter/global/2026-12-12",
@@ -1270651,7 +1270651,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108857+00:00"
+    "last_verified": "2026-12-12T23:37:03.731553+00:00"
   },
   "qwen/qwen3-vl-8b-instruct/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3-vl-8b-instruct/openrouter/global/2026-12-12",
@@ -1270667,7 +1270667,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108858+00:00"
+    "last_verified": "2026-12-12T23:37:03.731555+00:00"
   },
   "google/gemini-2.5-flash-image/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-2.5-flash-image/openrouter/global/2026-12-12",
@@ -1270683,7 +1270683,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108859+00:00"
+    "last_verified": "2026-12-12T23:37:03.731556+00:00"
   },
   "qwen/qwen3-vl-30b-a3b-instruct/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3-vl-30b-a3b-instruct/openrouter/global/2026-12-12",
@@ -1270699,7 +1270699,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108863+00:00"
+    "last_verified": "2026-12-12T23:37:03.731557+00:00"
   },
   "z-ai/glm-4.6/openrouter/global/2026-12-12": {
     "pricing_id": "z-ai/glm-4.6/openrouter/global/2026-12-12",
@@ -1270715,7 +1270715,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108864+00:00"
+    "last_verified": "2026-12-12T23:37:03.731558+00:00"
   },
   "anthropic/claude-sonnet-4.5/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-sonnet-4.5/openrouter/global/2026-12-12",
@@ -1270731,7 +1270731,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108865+00:00"
+    "last_verified": "2026-12-12T23:37:03.731560+00:00"
   },
   "deepseek/deepseek-v3.2-exp/openrouter/global/2026-12-12": {
     "pricing_id": "deepseek/deepseek-v3.2-exp/openrouter/global/2026-12-12",
@@ -1270747,7 +1270747,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108867+00:00"
+    "last_verified": "2026-12-12T23:37:03.731561+00:00"
   },
   "thedrummer/cydonia-24b-v4.1/openrouter/global/2026-12-12": {
     "pricing_id": "thedrummer/cydonia-24b-v4.1/openrouter/global/2026-12-12",
@@ -1270763,7 +1270763,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108868+00:00"
+    "last_verified": "2026-12-12T23:37:03.731562+00:00"
   },
   "relace/relace-apply-3/openrouter/global/2026-12-12": {
     "pricing_id": "relace/relace-apply-3/openrouter/global/2026-12-12",
@@ -1270779,7 +1270779,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108869+00:00"
+    "last_verified": "2026-12-12T23:37:03.731564+00:00"
   },
   "qwen/qwen3-vl-235b-a22b-instruct/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3-vl-235b-a22b-instruct/openrouter/global/2026-12-12",
@@ -1270795,7 +1270795,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108870+00:00"
+    "last_verified": "2026-12-12T23:37:03.731565+00:00"
   },
   "deepseek/deepseek-v3.1-terminus/openrouter/global/2026-12-12": {
     "pricing_id": "deepseek/deepseek-v3.1-terminus/openrouter/global/2026-12-12",
@@ -1270811,7 +1270811,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108872+00:00"
+    "last_verified": "2026-12-12T23:37:03.731566+00:00"
   },
   "qwen/qwen3-coder-flash/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3-coder-flash/openrouter/global/2026-12-12",
@@ -1270827,7 +1270827,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108873+00:00"
+    "last_verified": "2026-12-12T23:37:03.731568+00:00"
   },
   "qwen/qwen3-next-80b-a3b-instruct/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3-next-80b-a3b-instruct/openrouter/global/2026-12-12",
@@ -1270843,7 +1270843,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108874+00:00"
+    "last_verified": "2026-12-12T23:37:03.731569+00:00"
   },
   "nousresearch/hermes-4-405b/openrouter/global/2026-12-12": {
     "pricing_id": "nousresearch/hermes-4-405b/openrouter/global/2026-12-12",
@@ -1270859,7 +1270859,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108877+00:00"
+    "last_verified": "2026-12-12T23:37:03.731570+00:00"
   },
   "deepseek/deepseek-chat-v3.1/openrouter/global/2026-12-12": {
     "pricing_id": "deepseek/deepseek-chat-v3.1/openrouter/global/2026-12-12",
@@ -1270875,7 +1270875,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108879+00:00"
+    "last_verified": "2026-12-12T23:37:03.731572+00:00"
   },
   "z-ai/glm-4.5v/openrouter/global/2026-12-12": {
     "pricing_id": "z-ai/glm-4.5v/openrouter/global/2026-12-12",
@@ -1270891,7 +1270891,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108880+00:00"
+    "last_verified": "2026-12-12T23:37:03.731573+00:00"
   },
   "openai/gpt-5/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5/openrouter/global/2026-12-12",
@@ -1270907,7 +1270907,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108881+00:00"
+    "last_verified": "2026-12-12T23:37:03.731575+00:00"
   },
   "openai/gpt-5-mini/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5-mini/openrouter/global/2026-12-12",
@@ -1270923,7 +1270923,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108883+00:00"
+    "last_verified": "2026-12-12T23:37:03.731576+00:00"
   },
   "openai/gpt-5-nano/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-5-nano/openrouter/global/2026-12-12",
@@ -1270939,7 +1270939,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108884+00:00"
+    "last_verified": "2026-12-12T23:37:03.731577+00:00"
   },
   "openai/gpt-oss-120b/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-oss-120b/openrouter/global/2026-12-12",
@@ -1270955,7 +1270955,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108886+00:00"
+    "last_verified": "2026-12-12T23:37:03.731578+00:00"
   },
   "openai/gpt-oss-120b:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-oss-120b:batch/openrouter/global/2026-12-12",
@@ -1270971,7 +1270971,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108887+00:00"
+    "last_verified": "2026-12-12T23:37:03.731580+00:00"
   },
   "openai/gpt-oss-20b/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-oss-20b/openrouter/global/2026-12-12",
@@ -1270987,7 +1270987,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108888+00:00"
+    "last_verified": "2026-12-12T23:37:03.731581+00:00"
   },
   "openai/gpt-oss-20b:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-oss-20b:batch/openrouter/global/2026-12-12",
@@ -1271003,7 +1271003,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108890+00:00"
+    "last_verified": "2026-12-12T23:37:03.731582+00:00"
   },
   "anthropic/claude-opus-4.1/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-opus-4.1/openrouter/global/2026-12-12",
@@ -1271019,7 +1271019,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108893+00:00"
+    "last_verified": "2026-12-12T23:37:03.731584+00:00"
   },
   "anthropic/claude-opus-4.1:batch/openrouter/global/2026-12-12": {
     "pricing_id": "anthropic/claude-opus-4.1:batch/openrouter/global/2026-12-12",
@@ -1271035,7 +1271035,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108894+00:00"
+    "last_verified": "2026-12-12T23:37:03.731585+00:00"
   },
   "mistralai/codestral-2508/openrouter/global/2026-12-12": {
     "pricing_id": "mistralai/codestral-2508/openrouter/global/2026-12-12",
@@ -1271051,7 +1271051,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108895+00:00"
+    "last_verified": "2026-12-12T23:37:03.731586+00:00"
   },
   "mistralai/codestral-2508:batch/openrouter/global/2026-12-12": {
     "pricing_id": "mistralai/codestral-2508:batch/openrouter/global/2026-12-12",
@@ -1271067,7 +1271067,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108897+00:00"
+    "last_verified": "2026-12-12T23:37:03.731587+00:00"
   },
   "qwen/qwen3-coder-30b-a3b-instruct/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3-coder-30b-a3b-instruct/openrouter/global/2026-12-12",
@@ -1271083,7 +1271083,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108900+00:00"
+    "last_verified": "2026-12-12T23:37:03.731589+00:00"
   },
   "qwen/qwen3-30b-a3b-instruct-2507/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3-30b-a3b-instruct-2507/openrouter/global/2026-12-12",
@@ -1271099,7 +1271099,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108901+00:00"
+    "last_verified": "2026-12-12T23:37:03.731590+00:00"
   },
   "z-ai/glm-4.5/openrouter/global/2026-12-12": {
     "pricing_id": "z-ai/glm-4.5/openrouter/global/2026-12-12",
@@ -1271115,7 +1271115,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108902+00:00"
+    "last_verified": "2026-12-12T23:37:03.731591+00:00"
   },
   "z-ai/glm-4.5-air/openrouter/global/2026-12-12": {
     "pricing_id": "z-ai/glm-4.5-air/openrouter/global/2026-12-12",
@@ -1271131,7 +1271131,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108904+00:00"
+    "last_verified": "2026-12-12T23:37:03.731595+00:00"
   },
   "qwen/qwen3-coder/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3-coder/openrouter/global/2026-12-12",
@@ -1271147,7 +1271147,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108905+00:00"
+    "last_verified": "2026-12-12T23:37:03.731596+00:00"
   },
   "bytedance/ui-tars-1.5-7b/openrouter/global/2026-12-12": {
     "pricing_id": "bytedance/ui-tars-1.5-7b/openrouter/global/2026-12-12",
@@ -1271163,7 +1271163,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108906+00:00"
+    "last_verified": "2026-12-12T23:37:03.731598+00:00"
   },
   "google/gemini-2.5-flash-lite/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-2.5-flash-lite/openrouter/global/2026-12-12",
@@ -1271179,7 +1271179,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108908+00:00"
+    "last_verified": "2026-12-12T23:37:03.731599+00:00"
   },
   "qwen/qwen3-235b-a22b-2507/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3-235b-a22b-2507/openrouter/global/2026-12-12",
@@ -1271195,7 +1271195,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108909+00:00"
+    "last_verified": "2026-12-12T23:37:03.731600+00:00"
   },
   "cognitivecomputations/dolphin-mistral-24b-venice-edition/openrouter/global/2026-12-12": {
     "pricing_id": "cognitivecomputations/dolphin-mistral-24b-venice-edition/openrouter/global/2026-12-12",
@@ -1271211,7 +1271211,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108910+00:00"
+    "last_verified": "2026-12-12T23:37:03.731601+00:00"
   },
   "tngtech/deepseek-r1t2-chimera/openrouter/global/2026-12-12": {
     "pricing_id": "tngtech/deepseek-r1t2-chimera/openrouter/global/2026-12-12",
@@ -1271227,7 +1271227,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108911+00:00"
+    "last_verified": "2026-12-12T23:37:03.731603+00:00"
   },
   "morph/morph-v3-large/openrouter/global/2026-12-12": {
     "pricing_id": "morph/morph-v3-large/openrouter/global/2026-12-12",
@@ -1271243,7 +1271243,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108913+00:00"
+    "last_verified": "2026-12-12T23:37:03.731604+00:00"
   },
   "morph/morph-v3-large:batch/openrouter/global/2026-12-12": {
     "pricing_id": "morph/morph-v3-large:batch/openrouter/global/2026-12-12",
@@ -1271259,7 +1271259,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108914+00:00"
+    "last_verified": "2026-12-12T23:37:03.731605+00:00"
   },
   "morph/morph-v3-fast/openrouter/global/2026-12-12": {
     "pricing_id": "morph/morph-v3-fast/openrouter/global/2026-12-12",
@@ -1271275,7 +1271275,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108915+00:00"
+    "last_verified": "2026-12-12T23:37:03.731607+00:00"
   },
   "morph/morph-v3-fast:batch/openrouter/global/2026-12-12": {
     "pricing_id": "morph/morph-v3-fast:batch/openrouter/global/2026-12-12",
@@ -1271291,7 +1271291,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108917+00:00"
+    "last_verified": "2026-12-12T23:37:03.731608+00:00"
   },
   "mistralai/mistral-small-3.2-24b-instruct/openrouter/global/2026-12-12": {
     "pricing_id": "mistralai/mistral-small-3.2-24b-instruct/openrouter/global/2026-12-12",
@@ -1271307,7 +1271307,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108918+00:00"
+    "last_verified": "2026-12-12T23:37:03.731609+00:00"
   },
   "google/gemini-2.5-pro-preview/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemini-2.5-pro-preview/openrouter/global/2026-12-12",
@@ -1271323,7 +1271323,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108919+00:00"
+    "last_verified": "2026-12-12T23:37:03.731611+00:00"
   },
   "deepseek/deepseek-r1-0528/openrouter/global/2026-12-12": {
     "pricing_id": "deepseek/deepseek-r1-0528/openrouter/global/2026-12-12",
@@ -1271339,7 +1271339,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108921+00:00"
+    "last_verified": "2026-12-12T23:37:03.731612+00:00"
   },
   "meta-llama/llama-guard-4-12b/openrouter/global/2026-12-12": {
     "pricing_id": "meta-llama/llama-guard-4-12b/openrouter/global/2026-12-12",
@@ -1271355,7 +1271355,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108922+00:00"
+    "last_verified": "2026-12-12T23:37:03.731613+00:00"
   },
   "qwen/qwen3-30b-a3b/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3-30b-a3b/openrouter/global/2026-12-12",
@@ -1271371,7 +1271371,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108923+00:00"
+    "last_verified": "2026-12-12T23:37:03.731615+00:00"
   },
   "qwen/qwen3-14b/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3-14b/openrouter/global/2026-12-12",
@@ -1271387,7 +1271387,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108924+00:00"
+    "last_verified": "2026-12-12T23:37:03.731616+00:00"
   },
   "qwen/qwen3-32b/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen3-32b/openrouter/global/2026-12-12",
@@ -1271403,7 +1271403,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108926+00:00"
+    "last_verified": "2026-12-12T23:37:03.731617+00:00"
   },
   "openai/gpt-4.1/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-4.1/openrouter/global/2026-12-12",
@@ -1271419,7 +1271419,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108927+00:00"
+    "last_verified": "2026-12-12T23:37:03.731618+00:00"
   },
   "openai/gpt-4.1:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-4.1:batch/openrouter/global/2026-12-12",
@@ -1271435,7 +1271435,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108928+00:00"
+    "last_verified": "2026-12-12T23:37:03.731620+00:00"
   },
   "openai/gpt-4.1-mini/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-4.1-mini/openrouter/global/2026-12-12",
@@ -1271451,7 +1271451,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108930+00:00"
+    "last_verified": "2026-12-12T23:37:03.731621+00:00"
   },
   "openai/gpt-4.1-mini:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-4.1-mini:batch/openrouter/global/2026-12-12",
@@ -1271467,7 +1271467,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108931+00:00"
+    "last_verified": "2026-12-12T23:37:03.731622+00:00"
   },
   "openai/gpt-4.1-nano/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-4.1-nano/openrouter/global/2026-12-12",
@@ -1271483,7 +1271483,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108932+00:00"
+    "last_verified": "2026-12-12T23:37:03.731624+00:00"
   },
   "meta-llama/llama-4-maverick/openrouter/global/2026-12-12": {
     "pricing_id": "meta-llama/llama-4-maverick/openrouter/global/2026-12-12",
@@ -1271499,7 +1271499,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108934+00:00"
+    "last_verified": "2026-12-12T23:37:03.731625+00:00"
   },
   "meta-llama/llama-4-scout/openrouter/global/2026-12-12": {
     "pricing_id": "meta-llama/llama-4-scout/openrouter/global/2026-12-12",
@@ -1271515,7 +1271515,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108935+00:00"
+    "last_verified": "2026-12-12T23:37:03.731626+00:00"
   },
   "deepseek/deepseek-chat-v3-0324/openrouter/global/2026-12-12": {
     "pricing_id": "deepseek/deepseek-chat-v3-0324/openrouter/global/2026-12-12",
@@ -1271531,7 +1271531,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108936+00:00"
+    "last_verified": "2026-12-12T23:37:03.731630+00:00"
   },
   "mistralai/mistral-small-3.1-24b-instruct/openrouter/global/2026-12-12": {
     "pricing_id": "mistralai/mistral-small-3.1-24b-instruct/openrouter/global/2026-12-12",
@@ -1271547,7 +1271547,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108937+00:00"
+    "last_verified": "2026-12-12T23:37:03.731631+00:00"
   },
   "google/gemma-3-4b-it/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemma-3-4b-it/openrouter/global/2026-12-12",
@@ -1271563,7 +1271563,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108939+00:00"
+    "last_verified": "2026-12-12T23:37:03.731632+00:00"
   },
   "google/gemma-3-12b-it/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemma-3-12b-it/openrouter/global/2026-12-12",
@@ -1271579,7 +1271579,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108940+00:00"
+    "last_verified": "2026-12-12T23:37:03.731634+00:00"
   },
   "cohere/command-a/openrouter/global/2026-12-12": {
     "pricing_id": "cohere/command-a/openrouter/global/2026-12-12",
@@ -1271595,7 +1271595,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108941+00:00"
+    "last_verified": "2026-12-12T23:37:03.731635+00:00"
   },
   "rekaai/reka-flash-3/openrouter/global/2026-12-12": {
     "pricing_id": "rekaai/reka-flash-3/openrouter/global/2026-12-12",
@@ -1271611,7 +1271611,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108943+00:00"
+    "last_verified": "2026-12-12T23:37:03.731636+00:00"
   },
   "google/gemma-3-27b-it/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemma-3-27b-it/openrouter/global/2026-12-12",
@@ -1271627,7 +1271627,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108944+00:00"
+    "last_verified": "2026-12-12T23:37:03.731637+00:00"
   },
   "thedrummer/skyfall-36b-v2/openrouter/global/2026-12-12": {
     "pricing_id": "thedrummer/skyfall-36b-v2/openrouter/global/2026-12-12",
@@ -1271643,7 +1271643,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108945+00:00"
+    "last_verified": "2026-12-12T23:37:03.731639+00:00"
   },
   "perplexity/sonar-reasoning-pro/openrouter/global/2026-12-12": {
     "pricing_id": "perplexity/sonar-reasoning-pro/openrouter/global/2026-12-12",
@@ -1271659,7 +1271659,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108947+00:00"
+    "last_verified": "2026-12-12T23:37:03.731640+00:00"
   },
   "perplexity/sonar-pro/openrouter/global/2026-12-12": {
     "pricing_id": "perplexity/sonar-pro/openrouter/global/2026-12-12",
@@ -1271675,7 +1271675,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108948+00:00"
+    "last_verified": "2026-12-12T23:37:03.731641+00:00"
   },
   "perplexity/sonar-deep-research/openrouter/global/2026-12-12": {
     "pricing_id": "perplexity/sonar-deep-research/openrouter/global/2026-12-12",
@@ -1271691,7 +1271691,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108949+00:00"
+    "last_verified": "2026-12-12T23:37:03.731644+00:00"
   },
   "aion-labs/aion-rp-llama-3.1-8b/openrouter/global/2026-12-12": {
     "pricing_id": "aion-labs/aion-rp-llama-3.1-8b/openrouter/global/2026-12-12",
@@ -1271707,7 +1271707,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108950+00:00"
+    "last_verified": "2026-12-12T23:37:03.731646+00:00"
   },
   "qwen/qwen2.5-vl-72b-instruct/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen2.5-vl-72b-instruct/openrouter/global/2026-12-12",
@@ -1271723,7 +1271723,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108952+00:00"
+    "last_verified": "2026-12-12T23:37:03.731647+00:00"
   },
   "qwen/qwen-plus/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen-plus/openrouter/global/2026-12-12",
@@ -1271739,7 +1271739,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108953+00:00"
+    "last_verified": "2026-12-12T23:37:03.731648+00:00"
   },
   "mistralai/mistral-small-24b-instruct-2501/openrouter/global/2026-12-12": {
     "pricing_id": "mistralai/mistral-small-24b-instruct-2501/openrouter/global/2026-12-12",
@@ -1271755,7 +1271755,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108954+00:00"
+    "last_verified": "2026-12-12T23:37:03.731650+00:00"
   },
   "perplexity/sonar/openrouter/global/2026-12-12": {
     "pricing_id": "perplexity/sonar/openrouter/global/2026-12-12",
@@ -1271771,7 +1271771,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108956+00:00"
+    "last_verified": "2026-12-12T23:37:03.731651+00:00"
   },
   "microsoft/phi-4/openrouter/global/2026-12-12": {
     "pricing_id": "microsoft/phi-4/openrouter/global/2026-12-12",
@@ -1271787,7 +1271787,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108957+00:00"
+    "last_verified": "2026-12-12T23:37:03.731652+00:00"
   },
   "deepseek/deepseek-chat/openrouter/global/2026-12-12": {
     "pricing_id": "deepseek/deepseek-chat/openrouter/global/2026-12-12",
@@ -1271803,7 +1271803,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108958+00:00"
+    "last_verified": "2026-12-12T23:37:03.731653+00:00"
   },
   "cohere/command-r7b-12-2024/openrouter/global/2026-12-12": {
     "pricing_id": "cohere/command-r7b-12-2024/openrouter/global/2026-12-12",
@@ -1271819,7 +1271819,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108962+00:00"
+    "last_verified": "2026-12-12T23:37:03.731655+00:00"
   },
   "meta-llama/llama-3.3-70b-instruct/openrouter/global/2026-12-12": {
     "pricing_id": "meta-llama/llama-3.3-70b-instruct/openrouter/global/2026-12-12",
@@ -1271835,7 +1271835,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108963+00:00"
+    "last_verified": "2026-12-12T23:37:03.731656+00:00"
   },
   "amazon/nova-lite-v1/openrouter/global/2026-12-12": {
     "pricing_id": "amazon/nova-lite-v1/openrouter/global/2026-12-12",
@@ -1271851,7 +1271851,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108965+00:00"
+    "last_verified": "2026-12-12T23:37:03.731660+00:00"
   },
   "amazon/nova-micro-v1/openrouter/global/2026-12-12": {
     "pricing_id": "amazon/nova-micro-v1/openrouter/global/2026-12-12",
@@ -1271867,7 +1271867,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108966+00:00"
+    "last_verified": "2026-12-12T23:37:03.731661+00:00"
   },
   "amazon/nova-pro-v1/openrouter/global/2026-12-12": {
     "pricing_id": "amazon/nova-pro-v1/openrouter/global/2026-12-12",
@@ -1271883,7 +1271883,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108967+00:00"
+    "last_verified": "2026-12-12T23:37:03.731663+00:00"
   },
   "openai/gpt-4o-2024-11-20/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-4o-2024-11-20/openrouter/global/2026-12-12",
@@ -1271899,7 +1271899,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108971+00:00"
+    "last_verified": "2026-12-12T23:37:03.731664+00:00"
   },
   "qwen/qwen-2.5-coder-32b-instruct/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen-2.5-coder-32b-instruct/openrouter/global/2026-12-12",
@@ -1271915,7 +1271915,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108972+00:00"
+    "last_verified": "2026-12-12T23:37:03.731665+00:00"
   },
   "thedrummer/unslopnemo-12b/openrouter/global/2026-12-12": {
     "pricing_id": "thedrummer/unslopnemo-12b/openrouter/global/2026-12-12",
@@ -1271931,7 +1271931,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108973+00:00"
+    "last_verified": "2026-12-12T23:37:03.731667+00:00"
   },
   "meta-llama/llama-3.2-3b-instruct/openrouter/global/2026-12-12": {
     "pricing_id": "meta-llama/llama-3.2-3b-instruct/openrouter/global/2026-12-12",
@@ -1271947,7 +1271947,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108974+00:00"
+    "last_verified": "2026-12-12T23:37:03.731673+00:00"
   },
   "qwen/qwen-2.5-72b-instruct/openrouter/global/2026-12-12": {
     "pricing_id": "qwen/qwen-2.5-72b-instruct/openrouter/global/2026-12-12",
@@ -1271963,7 +1271963,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108976+00:00"
+    "last_verified": "2026-12-12T23:37:03.731674+00:00"
   },
   "cohere/command-r-08-2024/openrouter/global/2026-12-12": {
     "pricing_id": "cohere/command-r-08-2024/openrouter/global/2026-12-12",
@@ -1271979,7 +1271979,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108979+00:00"
+    "last_verified": "2026-12-12T23:37:03.731675+00:00"
   },
   "cohere/command-r-plus-08-2024/openrouter/global/2026-12-12": {
     "pricing_id": "cohere/command-r-plus-08-2024/openrouter/global/2026-12-12",
@@ -1271995,7 +1271995,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108980+00:00"
+    "last_verified": "2026-12-12T23:37:03.731677+00:00"
   },
   "sao10k/l3-lunaris-8b/openrouter/global/2026-12-12": {
     "pricing_id": "sao10k/l3-lunaris-8b/openrouter/global/2026-12-12",
@@ -1272011,7 +1272011,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108982+00:00"
+    "last_verified": "2026-12-12T23:37:03.731680+00:00"
   },
   "openai/gpt-4o-2024-08-06/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-4o-2024-08-06/openrouter/global/2026-12-12",
@@ -1272027,7 +1272027,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108983+00:00"
+    "last_verified": "2026-12-12T23:37:03.731681+00:00"
   },
   "meta-llama/llama-3.1-70b-instruct/openrouter/global/2026-12-12": {
     "pricing_id": "meta-llama/llama-3.1-70b-instruct/openrouter/global/2026-12-12",
@@ -1272043,7 +1272043,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108984+00:00"
+    "last_verified": "2026-12-12T23:37:03.731683+00:00"
   },
   "meta-llama/llama-3.1-8b-instruct/openrouter/global/2026-12-12": {
     "pricing_id": "meta-llama/llama-3.1-8b-instruct/openrouter/global/2026-12-12",
@@ -1272059,7 +1272059,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108985+00:00"
+    "last_verified": "2026-12-12T23:37:03.731684+00:00"
   },
   "mistralai/mistral-nemo/openrouter/global/2026-12-12": {
     "pricing_id": "mistralai/mistral-nemo/openrouter/global/2026-12-12",
@@ -1272075,7 +1272075,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108987+00:00"
+    "last_verified": "2026-12-12T23:37:03.731685+00:00"
   },
   "openai/gpt-4o-mini/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-4o-mini/openrouter/global/2026-12-12",
@@ -1272091,7 +1272091,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108988+00:00"
+    "last_verified": "2026-12-12T23:37:03.731686+00:00"
   },
   "openai/gpt-4o-mini-2024-07-18/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-4o-mini-2024-07-18/openrouter/global/2026-12-12",
@@ -1272107,7 +1272107,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108989+00:00"
+    "last_verified": "2026-12-12T23:37:03.731688+00:00"
   },
   "openai/gpt-4o-mini:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-4o-mini:batch/openrouter/global/2026-12-12",
@@ -1272123,7 +1272123,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108991+00:00"
+    "last_verified": "2026-12-12T23:37:03.731689+00:00"
   },
   "google/gemma-2-27b-it/openrouter/global/2026-12-12": {
     "pricing_id": "google/gemma-2-27b-it/openrouter/global/2026-12-12",
@@ -1272139,7 +1272139,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108994+00:00"
+    "last_verified": "2026-12-12T23:37:03.731691+00:00"
   },
   "openai/gpt-4o/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-4o/openrouter/global/2026-12-12",
@@ -1272155,7 +1272155,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108995+00:00"
+    "last_verified": "2026-12-12T23:37:03.731692+00:00"
   },
   "openai/gpt-4o-2024-05-13/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-4o-2024-05-13/openrouter/global/2026-12-12",
@@ -1272171,7 +1272171,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108996+00:00"
+    "last_verified": "2026-12-12T23:37:03.731693+00:00"
   },
   "openai/gpt-4o:batch/openrouter/global/2026-12-12": {
     "pricing_id": "openai/gpt-4o:batch/openrouter/global/2026-12-12",
@@ -1272187,7 +1272187,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108998+00:00"
+    "last_verified": "2026-12-12T23:37:03.731694+00:00"
   },
   "gryphe/mythomax-l2-13b/openrouter/global/2026-12-12": {
     "pricing_id": "gryphe/mythomax-l2-13b/openrouter/global/2026-12-12",
@@ -1272203,7 +1272203,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.108999+00:00"
+    "last_verified": "2026-12-12T23:37:03.731696+00:00"
   },
   "openrouter/free/openrouter/global/2026-12-12": {
     "pricing_id": "openrouter/free/openrouter/global/2026-12-12",
@@ -1272219,7 +1272219,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:23.109000+00:00"
+    "last_verified": "2026-12-12T23:37:03.731697+00:00"
   },
   "openai/gpt-5.4 (<272k context length)/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.4 (<272k context length)/official/global/2026-12-12",
@@ -1272233,7 +1272233,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938204+00:00"
+    "last_verified": "2026-12-12T23:37:35.170119+00:00"
   },
   "openai/gpt-5.4-pro (<272k context length)/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.4-pro (<272k context length)/official/global/2026-12-12",
@@ -1272247,7 +1272247,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938229+00:00"
+    "last_verified": "2026-12-12T23:37:35.170143+00:00"
   },
   "openai/gpt-5.2/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.2/official/global/2026-12-12",
@@ -1272261,7 +1272261,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938232+00:00"
+    "last_verified": "2026-12-12T23:37:35.170147+00:00"
   },
   "openai/gpt-5.1/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.1/official/global/2026-12-12",
@@ -1272275,7 +1272275,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938234+00:00"
+    "last_verified": "2026-12-12T23:37:35.170149+00:00"
   },
   "openai/gpt-5/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-5/official/global/2026-12-12",
@@ -1272289,7 +1272289,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938236+00:00"
+    "last_verified": "2026-12-12T23:37:35.170151+00:00"
   },
   "openai/gpt-5-mini/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-5-mini/official/global/2026-12-12",
@@ -1272303,7 +1272303,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938238+00:00"
+    "last_verified": "2026-12-12T23:37:35.170153+00:00"
   },
   "openai/gpt-5-nano/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-5-nano/official/global/2026-12-12",
@@ -1272317,7 +1272317,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938240+00:00"
+    "last_verified": "2026-12-12T23:37:35.170155+00:00"
   },
   "openai/gpt-5.2-pro/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.2-pro/official/global/2026-12-12",
@@ -1272331,7 +1272331,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938242+00:00"
+    "last_verified": "2026-12-12T23:37:35.170157+00:00"
   },
   "openai/gpt-5-pro/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-5-pro/official/global/2026-12-12",
@@ -1272345,7 +1272345,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938244+00:00"
+    "last_verified": "2026-12-12T23:37:35.170159+00:00"
   },
   "openai/gpt-4.1/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4.1/official/global/2026-12-12",
@@ -1272359,7 +1272359,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938262+00:00"
+    "last_verified": "2026-12-12T23:37:35.170161+00:00"
   },
   "openai/gpt-4.1-mini/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4.1-mini/official/global/2026-12-12",
@@ -1272373,7 +1272373,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938264+00:00"
+    "last_verified": "2026-12-12T23:37:35.170163+00:00"
   },
   "openai/gpt-4.1-nano/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4.1-nano/official/global/2026-12-12",
@@ -1272387,7 +1272387,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938266+00:00"
+    "last_verified": "2026-12-12T23:37:35.170164+00:00"
   },
   "openai/gpt-4o/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4o/official/global/2026-12-12",
@@ -1272401,7 +1272401,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938268+00:00"
+    "last_verified": "2026-12-12T23:37:35.170166+00:00"
   },
   "openai/gpt-4o-2024-05-13/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4o-2024-05-13/official/global/2026-12-12",
@@ -1272415,7 +1272415,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938269+00:00"
+    "last_verified": "2026-12-12T23:37:35.170168+00:00"
   },
   "openai/gpt-4o-mini/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4o-mini/official/global/2026-12-12",
@@ -1272429,7 +1272429,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938271+00:00"
+    "last_verified": "2026-12-12T23:37:35.170170+00:00"
   },
   "openai/o1-pro/official/global/2026-12-12": {
     "pricing_id": "openai/o1-pro/official/global/2026-12-12",
@@ -1272443,7 +1272443,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938272+00:00"
+    "last_verified": "2026-12-12T23:37:35.170171+00:00"
   },
   "openai/o3-pro/official/global/2026-12-12": {
     "pricing_id": "openai/o3-pro/official/global/2026-12-12",
@@ -1272457,7 +1272457,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938274+00:00"
+    "last_verified": "2026-12-12T23:37:35.170173+00:00"
   },
   "openai/o3-deep-research/official/global/2026-12-12": {
     "pricing_id": "openai/o3-deep-research/official/global/2026-12-12",
@@ -1272471,7 +1272471,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938276+00:00"
+    "last_verified": "2026-12-12T23:37:35.170175+00:00"
   },
   "openai/o4-mini/official/global/2026-12-12": {
     "pricing_id": "openai/o4-mini/official/global/2026-12-12",
@@ -1272485,7 +1272485,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938278+00:00"
+    "last_verified": "2026-12-12T23:37:35.170177+00:00"
   },
   "openai/o4-mini-deep-research/official/global/2026-12-12": {
     "pricing_id": "openai/o4-mini-deep-research/official/global/2026-12-12",
@@ -1272499,7 +1272499,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938303+00:00"
+    "last_verified": "2026-12-12T23:37:35.170179+00:00"
   },
   "openai/o3-mini/official/global/2026-12-12": {
     "pricing_id": "openai/o3-mini/official/global/2026-12-12",
@@ -1272513,7 +1272513,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938305+00:00"
+    "last_verified": "2026-12-12T23:37:35.170180+00:00"
   },
   "openai/o1-mini/official/global/2026-12-12": {
     "pricing_id": "openai/o1-mini/official/global/2026-12-12",
@@ -1272527,7 +1272527,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938307+00:00"
+    "last_verified": "2026-12-12T23:37:35.170182+00:00"
   },
   "openai/computer-use-preview/official/global/2026-12-12": {
     "pricing_id": "openai/computer-use-preview/official/global/2026-12-12",
@@ -1272541,7 +1272541,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938308+00:00"
+    "last_verified": "2026-12-12T23:37:35.170184+00:00"
   },
   "openai/gpt-image-1.5/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-image-1.5/official/global/2026-12-12",
@@ -1272555,7 +1272555,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938310+00:00"
+    "last_verified": "2026-12-12T23:37:35.170186+00:00"
   },
   "openai/chatgpt-image-latest/official/global/2026-12-12": {
     "pricing_id": "openai/chatgpt-image-latest/official/global/2026-12-12",
@@ -1272569,7 +1272569,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938311+00:00"
+    "last_verified": "2026-12-12T23:37:35.170188+00:00"
   },
   "openai/gpt-image-1/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-image-1/official/global/2026-12-12",
@@ -1272583,7 +1272583,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938313+00:00"
+    "last_verified": "2026-12-12T23:37:35.170189+00:00"
   },
   "openai/gpt-image-1-mini/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-image-1-mini/official/global/2026-12-12",
@@ -1272597,7 +1272597,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938314+00:00"
+    "last_verified": "2026-12-12T23:37:35.170191+00:00"
   },
   "openai/gpt-5.4 (>272k context length)/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.4 (>272k context length)/official/global/2026-12-12",
@@ -1272611,7 +1272611,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938316+00:00"
+    "last_verified": "2026-12-12T23:37:35.170193+00:00"
   },
   "openai/gpt-5.4-pro (>272k context length)/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.4-pro (>272k context length)/official/global/2026-12-12",
@@ -1272625,7 +1272625,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938318+00:00"
+    "last_verified": "2026-12-12T23:37:35.170194+00:00"
   },
   "openai/gpt-5.3-chat-latest/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.3-chat-latest/official/global/2026-12-12",
@@ -1272639,7 +1272639,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938321+00:00"
+    "last_verified": "2026-12-12T23:37:35.170195+00:00"
   },
   "openai/gpt-5.2-chat-latest/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.2-chat-latest/official/global/2026-12-12",
@@ -1272653,7 +1272653,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938323+00:00"
+    "last_verified": "2026-12-12T23:37:35.170197+00:00"
   },
   "openai/gpt-5.1-chat-latest/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.1-chat-latest/official/global/2026-12-12",
@@ -1272667,7 +1272667,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938324+00:00"
+    "last_verified": "2026-12-12T23:37:35.170199+00:00"
   },
   "openai/gpt-5-chat-latest/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-5-chat-latest/official/global/2026-12-12",
@@ -1272681,7 +1272681,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938326+00:00"
+    "last_verified": "2026-12-12T23:37:35.170200+00:00"
   },
   "openai/gpt-5.3-codex/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.3-codex/official/global/2026-12-12",
@@ -1272695,7 +1272695,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938327+00:00"
+    "last_verified": "2026-12-12T23:37:35.170201+00:00"
   },
   "openai/gpt-5.2-codex/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.2-codex/official/global/2026-12-12",
@@ -1272709,7 +1272709,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938329+00:00"
+    "last_verified": "2026-12-12T23:37:35.170203+00:00"
   },
   "openai/gpt-5.1-codex-max/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.1-codex-max/official/global/2026-12-12",
@@ -1272723,7 +1272723,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938331+00:00"
+    "last_verified": "2026-12-12T23:37:35.170205+00:00"
   },
   "openai/gpt-5.1-codex/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.1-codex/official/global/2026-12-12",
@@ -1272737,7 +1272737,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938332+00:00"
+    "last_verified": "2026-12-12T23:37:35.170206+00:00"
   },
   "openai/gpt-5-codex/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-5-codex/official/global/2026-12-12",
@@ -1272751,7 +1272751,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938334+00:00"
+    "last_verified": "2026-12-12T23:37:35.170208+00:00"
   },
   "openai/gpt-realtime/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-realtime/official/global/2026-12-12",
@@ -1272765,7 +1272765,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938335+00:00"
+    "last_verified": "2026-12-12T23:37:35.170209+00:00"
   },
   "openai/gpt-realtime-1.5/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-realtime-1.5/official/global/2026-12-12",
@@ -1272779,7 +1272779,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938338+00:00"
+    "last_verified": "2026-12-12T23:37:35.170211+00:00"
   },
   "openai/gpt-realtime-mini/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-realtime-mini/official/global/2026-12-12",
@@ -1272793,7 +1272793,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938340+00:00"
+    "last_verified": "2026-12-12T23:37:35.170213+00:00"
   },
   "openai/gpt-4o-realtime-preview/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4o-realtime-preview/official/global/2026-12-12",
@@ -1272807,7 +1272807,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938342+00:00"
+    "last_verified": "2026-12-12T23:37:35.170215+00:00"
   },
   "openai/gpt-4o-mini-realtime-preview/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4o-mini-realtime-preview/official/global/2026-12-12",
@@ -1272821,7 +1272821,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938343+00:00"
+    "last_verified": "2026-12-12T23:37:35.170216+00:00"
   },
   "openai/gpt-audio/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-audio/official/global/2026-12-12",
@@ -1272835,7 +1272835,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938344+00:00"
+    "last_verified": "2026-12-12T23:37:35.170218+00:00"
   },
   "openai/gpt-audio-1.5/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-audio-1.5/official/global/2026-12-12",
@@ -1272849,7 +1272849,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938346+00:00"
+    "last_verified": "2026-12-12T23:37:35.170219+00:00"
   },
   "openai/gpt-audio-mini/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-audio-mini/official/global/2026-12-12",
@@ -1272863,7 +1272863,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938348+00:00"
+    "last_verified": "2026-12-12T23:37:35.170221+00:00"
   },
   "openai/gpt-4o-audio-preview/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4o-audio-preview/official/global/2026-12-12",
@@ -1272877,7 +1272877,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938349+00:00"
+    "last_verified": "2026-12-12T23:37:35.170223+00:00"
   },
   "openai/gpt-4o-mini-audio-preview/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4o-mini-audio-preview/official/global/2026-12-12",
@@ -1272891,7 +1272891,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938351+00:00"
+    "last_verified": "2026-12-12T23:37:35.170225+00:00"
   },
   "openai/gpt-5.1-codex-mini/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-5.1-codex-mini/official/global/2026-12-12",
@@ -1272905,7 +1272905,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938353+00:00"
+    "last_verified": "2026-12-12T23:37:35.170227+00:00"
   },
   "openai/codex-mini-latest/official/global/2026-12-12": {
     "pricing_id": "openai/codex-mini-latest/official/global/2026-12-12",
@@ -1272919,7 +1272919,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938357+00:00"
+    "last_verified": "2026-12-12T23:37:35.170228+00:00"
   },
   "openai/gpt-5-search-api/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-5-search-api/official/global/2026-12-12",
@@ -1272933,7 +1272933,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938358+00:00"
+    "last_verified": "2026-12-12T23:37:35.170230+00:00"
   },
   "openai/gpt-4o-mini-search-preview/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4o-mini-search-preview/official/global/2026-12-12",
@@ -1272947,7 +1272947,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938360+00:00"
+    "last_verified": "2026-12-12T23:37:35.170232+00:00"
   },
   "openai/gpt-4o-search-preview/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4o-search-preview/official/global/2026-12-12",
@@ -1272961,7 +1272961,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938361+00:00"
+    "last_verified": "2026-12-12T23:37:35.170233+00:00"
   },
   "openai/o4-mini-2025-04-16/official/global/2026-12-12": {
     "pricing_id": "openai/o4-mini-2025-04-16/official/global/2026-12-12",
@@ -1272975,7 +1272975,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938362+00:00"
+    "last_verified": "2026-12-12T23:37:35.170235+00:00"
   },
   "openai/o4-mini-2025-04-16with data sharing/official/global/2026-12-12": {
     "pricing_id": "openai/o4-mini-2025-04-16with data sharing/official/global/2026-12-12",
@@ -1272989,7 +1272989,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938364+00:00"
+    "last_verified": "2026-12-12T23:37:35.170236+00:00"
   },
   "openai/gpt-4.1-2025-04-14/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4.1-2025-04-14/official/global/2026-12-12",
@@ -1273003,7 +1273003,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938365+00:00"
+    "last_verified": "2026-12-12T23:37:35.170238+00:00"
   },
   "openai/gpt-4.1-mini-2025-04-14/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4.1-mini-2025-04-14/official/global/2026-12-12",
@@ -1273017,7 +1273017,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938366+00:00"
+    "last_verified": "2026-12-12T23:37:35.170239+00:00"
   },
   "openai/gpt-4.1-nano-2025-04-14/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4.1-nano-2025-04-14/official/global/2026-12-12",
@@ -1273031,7 +1273031,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938367+00:00"
+    "last_verified": "2026-12-12T23:37:35.170255+00:00"
   },
   "openai/gpt-4o-2024-08-06/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4o-2024-08-06/official/global/2026-12-12",
@@ -1273045,7 +1273045,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938369+00:00"
+    "last_verified": "2026-12-12T23:37:35.170256+00:00"
   },
   "openai/gpt-4o-mini-2024-07-18/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4o-mini-2024-07-18/official/global/2026-12-12",
@@ -1273059,7 +1273059,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938372+00:00"
+    "last_verified": "2026-12-12T23:37:35.170258+00:00"
   },
   "openai/gpt-3.5-turbo/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-3.5-turbo/official/global/2026-12-12",
@@ -1273073,7 +1273073,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938373+00:00"
+    "last_verified": "2026-12-12T23:37:35.170259+00:00"
   },
   "openai/davinci-002/official/global/2026-12-12": {
     "pricing_id": "openai/davinci-002/official/global/2026-12-12",
@@ -1273087,7 +1273087,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938374+00:00"
+    "last_verified": "2026-12-12T23:37:35.170260+00:00"
   },
   "openai/babbage-002/official/global/2026-12-12": {
     "pricing_id": "openai/babbage-002/official/global/2026-12-12",
@@ -1273101,7 +1273101,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938376+00:00"
+    "last_verified": "2026-12-12T23:37:35.170262+00:00"
   },
   "openai/gpt-4o-mini-tts/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4o-mini-tts/official/global/2026-12-12",
@@ -1273115,7 +1273115,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938377+00:00"
+    "last_verified": "2026-12-12T23:37:35.170263+00:00"
   },
   "openai/gpt-4o-transcribe/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4o-transcribe/official/global/2026-12-12",
@@ -1273129,7 +1273129,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938379+00:00"
+    "last_verified": "2026-12-12T23:37:35.170264+00:00"
   },
   "openai/gpt-4o-transcribe-diarize/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4o-transcribe-diarize/official/global/2026-12-12",
@@ -1273143,7 +1273143,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938380+00:00"
+    "last_verified": "2026-12-12T23:37:35.170266+00:00"
   },
   "openai/gpt-4o-mini-transcribe/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4o-mini-transcribe/official/global/2026-12-12",
@@ -1273157,7 +1273157,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938382+00:00"
+    "last_verified": "2026-12-12T23:37:35.170267+00:00"
   },
   "openai/gpt-4-turbo-2024-04-09/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4-turbo-2024-04-09/official/global/2026-12-12",
@@ -1273171,7 +1273171,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938383+00:00"
+    "last_verified": "2026-12-12T23:37:35.170271+00:00"
   },
   "openai/gpt-4-0125-preview/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4-0125-preview/official/global/2026-12-12",
@@ -1273185,7 +1273185,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938384+00:00"
+    "last_verified": "2026-12-12T23:37:35.170272+00:00"
   },
   "openai/gpt-4-1106-preview/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4-1106-preview/official/global/2026-12-12",
@@ -1273199,7 +1273199,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938387+00:00"
+    "last_verified": "2026-12-12T23:37:35.170273+00:00"
   },
   "openai/gpt-4-1106-vision-preview/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4-1106-vision-preview/official/global/2026-12-12",
@@ -1273213,7 +1273213,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938389+00:00"
+    "last_verified": "2026-12-12T23:37:35.170275+00:00"
   },
   "openai/gpt-4-0613/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4-0613/official/global/2026-12-12",
@@ -1273227,7 +1273227,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938390+00:00"
+    "last_verified": "2026-12-12T23:37:35.170277+00:00"
   },
   "openai/gpt-4-0314/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4-0314/official/global/2026-12-12",
@@ -1273241,7 +1273241,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938391+00:00"
+    "last_verified": "2026-12-12T23:37:35.170278+00:00"
   },
   "openai/gpt-4-32k/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-4-32k/official/global/2026-12-12",
@@ -1273255,7 +1273255,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938393+00:00"
+    "last_verified": "2026-12-12T23:37:35.170279+00:00"
   },
   "openai/gpt-3.5-turbo-0125/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-3.5-turbo-0125/official/global/2026-12-12",
@@ -1273269,7 +1273269,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938394+00:00"
+    "last_verified": "2026-12-12T23:37:35.170281+00:00"
   },
   "openai/gpt-3.5-turbo-1106/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-3.5-turbo-1106/official/global/2026-12-12",
@@ -1273283,7 +1273283,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938396+00:00"
+    "last_verified": "2026-12-12T23:37:35.170282+00:00"
   },
   "openai/gpt-3.5-turbo-0613/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-3.5-turbo-0613/official/global/2026-12-12",
@@ -1273297,7 +1273297,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938397+00:00"
+    "last_verified": "2026-12-12T23:37:35.170283+00:00"
   },
   "openai/gpt-3.5-0301/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-3.5-0301/official/global/2026-12-12",
@@ -1273311,7 +1273311,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938398+00:00"
+    "last_verified": "2026-12-12T23:37:35.170287+00:00"
   },
   "openai/gpt-3.5-turbo-16k-0613/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-3.5-turbo-16k-0613/official/global/2026-12-12",
@@ -1273325,7 +1273325,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938400+00:00"
+    "last_verified": "2026-12-12T23:37:35.170288+00:00"
   },
   "openai/chatgpt-4o-latest/official/global/2026-12-12": {
     "pricing_id": "openai/chatgpt-4o-latest/official/global/2026-12-12",
@@ -1273339,7 +1273339,7 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938403+00:00"
+    "last_verified": "2026-12-12T23:37:35.170289+00:00"
   },
   "openai/gpt-3.5-turbo-instruct/official/global/2026-12-12": {
     "pricing_id": "openai/gpt-3.5-turbo-instruct/official/global/2026-12-12",
@@ -1273353,6 +1273353,6 @@
     "currency": "USD",
     "reasoning_tokens_charged": 0,
     "has_spot": 0,
-    "last_verified": "2026-12-12T01:03:47.938404+00:00"
+    "last_verified": "2026-12-12T23:37:35.170291+00:00"
   }
 }
